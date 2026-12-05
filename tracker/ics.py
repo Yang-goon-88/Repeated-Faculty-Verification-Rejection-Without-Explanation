@@ -54,7 +54,7 @@ def build(resolved: list[dict], today: date | None = None, site_url: str = "") -
              "X-WR-CALDESC:초록 접수 시작·마감 알람과 학술대회 개최일", "X-WR-TIMEZONE:Asia/Seoul",
              "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
     cutoff = today - timedelta(days=30)
-    horizon = today + timedelta(days=365)  # 캘린더도 오늘부터 1년 치만 싣는다(매주 다시 만들어 굴러간다)
+    horizon = today + timedelta(days=365)  # 캘린더도 오늘부터 1년 치만 싣는다(2주마다 다시 만들어 굴러간다)
     for r in resolved:
         short = r["acronym"] or r["name"]
         cred = r["credibility"]

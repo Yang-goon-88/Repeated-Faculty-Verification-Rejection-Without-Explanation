@@ -2,7 +2,9 @@ name: 학회 일정 갱신
 
 on:
   schedule:
-    - cron: "17 21 * * 0"   # 매주 월요일 06:17 KST: 크롤링 + 페이지·캘린더 재생성
+    # 2주마다 월요일 06:17 KST. cron 은 '격주'를 표현하지 못하므로 매주 깨우고,
+    # 아래 gate 가 짝수 주에만 통과시킨다. 다음 실행: 2026-12-07(월), 그다음 12-21.
+    - cron: "17 21 * * 0"
   workflow_dispatch:
     inputs:
       crawl:
@@ -21,7 +23,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.g.outputs.run }}
+    steps:
+      - id: g
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ] || [ $(( $(date -u +%s) / 604800 % 2 )) -eq 0 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "이번 주는 쉬는 주입니다(2주 주기)"; echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}         # 선택(무료). Google AI Studio 키

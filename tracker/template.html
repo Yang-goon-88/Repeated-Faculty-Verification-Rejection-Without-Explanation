@@ -97,7 +97,7 @@ const icsUrl = new URL("calendar.ics", location.href).href;
 document.getElementById("icsurl").textContent = icsUrl;
 if (location.protocol.startsWith("http")) document.getElementById("webcal").href = icsUrl.replace(/^https?:/, "webcal:");
 document.getElementById("stamp").textContent =
-  `마지막 크롤링 ${DATA.updated ? DATA.updated.slice(0,10) : "아직 없음"} · 페이지 생성 ${DATA.built} · 매주 월요일 자동 갱신`;
+  `마지막 크롤링 ${DATA.updated ? DATA.updated.slice(0,10) : "아직 없음"} · 페이지 생성 ${DATA.built} · 2주마다 월요일 자동 갱신`;
 
 // 다가오는 알람
 const up = [];

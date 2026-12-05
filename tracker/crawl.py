@@ -239,5 +239,5 @@ def run(only: str | None = None, today: date | None = None) -> None:
     elif CHANGES_FILE.exists():
         CHANGES_FILE.unlink()
     if provider:
-        print(f"AI 호출 {ai.called}회 (변경 없어 재사용 {ai.reused}곳, 상한으로 다음 주로 미룸 {ai.skipped}곳, 일시 장애로 실패 {ai.failed}곳)")
+        print(f"AI 호출 {ai.called}회 (변경 없어 재사용 {ai.reused}곳, 상한으로 다음 실행으로 미룸 {ai.skipped}곳, 일시 장애로 실패 {ai.failed}곳)")
     print(f"완료. 새로 감지된 변경 {len(changes)}건")
