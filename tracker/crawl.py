@@ -12,7 +12,7 @@ import requests
 import yaml
 
 from . import extract as rules
-from . import llm
+from . import ghmodels, llm
 
 ROOT = Path(__file__).resolve().parent.parent
 CONF_FILE = ROOT / "conferences.yaml"
@@ -92,7 +92,7 @@ def plausible(field: str, value: str, conf: dict, today: date) -> bool:
     return True
 
 
-def crawl_one(conf: dict, session: requests.Session, today: date, use_llm: bool) -> dict:
+def crawl_one(conf: dict, session: requests.Session, today: date, ai) -> dict:
     urls: list[str] = []
     for u in [conf.get("abstract_url"), conf.get("homepage"), *(conf.get("crawl_urls") or [])]:
         if u and u not in urls:
@@ -113,15 +113,15 @@ def crawl_one(conf: dict, session: requests.Session, today: date, use_llm: bool)
                         found[f] = {**res[f], "url": url, "method": "규칙"}
         pages.append(info)
         time.sleep(1.5)
-    if use_llm and texts:
+    if ai and texts:
         try:
-            res = llm.extract(conf["name"], texts, today)
+            res = ai.extract(conf["name"], texts, today)
             for f, v in res.items():
                 if f in DATE_FIELDS and not plausible(f, v["value"], conf, today):
                     continue
                 found[f] = {**v, "url": texts[0][0], "method": "AI"}
         except Exception as e:  # API 장애가 전체 크롤링을 막지 않게 한다
-            print(f"    [llm] 실패: {type(e).__name__}: {e}")
+            print(f"    [ai] 실패: {type(e).__name__}: {e}")
     if "start_date" in found and "end_date" not in found:
         found.pop("start_date")
     return {"pages": pages, "found": found}
@@ -131,8 +131,10 @@ def run(only: str | None = None, today: date | None = None) -> None:
     today = today or date.today()
     confs = load_conferences()
     state = load_state()
-    use_llm = llm.available()
-    print(f"크롤링 시작: {len(confs)}개 학회, 추출 방식 = {'AI + 규칙' if use_llm else '규칙'}")
+    # 유료 Claude 키가 있으면 그것을, 없으면 무료 GitHub Models 를, 둘 다 없으면 규칙만 쓴다
+    ai = llm if llm.available() else ghmodels if ghmodels.available() else None
+    how = {llm: f"Claude({llm.MODEL}) + 규칙", ghmodels: f"GitHub Models({ghmodels.MODEL}) + 규칙"}
+    print(f"크롤링 시작: {len(confs)}개 학회, 추출 방식 = {how.get(ai, '규칙')}")
     session = requests.Session()
     session.headers["User-Agent"] = UA
     changes: list[str] = []
@@ -143,7 +145,7 @@ def run(only: str | None = None, today: date | None = None) -> None:
             continue
         print(f"- {cid}")
         prev = state["conferences"].get(cid, {})
-        res = crawl_one(conf, session, today, use_llm)
+        res = crawl_one(conf, session, today, ai)
         ok = any("error" not in p for p in res["pages"])
         entry = {"checked_at": now, "pages": res["pages"],
                  "found": res["found"], "history": prev.get("history", [])}

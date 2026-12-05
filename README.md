@@ -14,8 +14,9 @@
    - 구글 캘린더: 다른 캘린더 `+` → URL로 추가. 구독 캘린더는 알림이 기본으로 꺼져 있으므로
      캘린더 설정에서 **종일 일정 알림**을 추가해야 휴대폰 알림이 옵니다.
    - 아이폰·맥 캘린더: 버튼을 누르면 당일 오전 9시 알림까지 함께 구독됩니다.
-4. (선택) AI 추출을 쓰려면 **Settings → Secrets and variables → Actions** 에 `ANTHROPIC_API_KEY` 를
-   등록합니다. 없어도 규칙 기반 추출로 동작합니다. 모델은 변수 `TRACKER_MODEL` 로 바꿀 수 있습니다.
+4. AI 추출은 **무료인 GitHub Models** 로 기본 동작합니다. Actions 가 주는 기본 토큰을 쓰므로 가입·결제·키 등록이
+   필요 없습니다. 모델은 변수 `GITHUB_MODELS_MODEL` 로 바꿀 수 있습니다(기본 `openai/gpt-4o-mini`).
+   (선택·유료) **Settings → Secrets and variables → Actions** 에 `ANTHROPIC_API_KEY` 를 등록하면 Claude 를 대신 씁니다.
 
 ## 보여주는 범위
 

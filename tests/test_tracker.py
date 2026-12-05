@@ -149,3 +149,10 @@ def test_workshop_and_account_deadlines_not_taken():
            "<p>OpenReview account for paper submission due January 15, 2027</p>"
            "<p>Poster abstract submission deadline: January 30, 2027</p>")
     assert r["abstract_deadline"]["value"] == "2027-01-30"
+
+
+def test_free_ai_excerpt_keeps_date_lines_within_budget():
+    from tracker import ghmodels
+    text = "\n".join(["menu"] * 50 + ["Abstract submission deadline", "15 January 2027"] + ["footer"] * 50)
+    out = ghmodels.excerpt(text, 500)
+    assert "15 January 2027" in out and "Abstract submission deadline" in out and len(out) <= 500

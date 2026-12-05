@@ -15,6 +15,7 @@ on:
 permissions:
   contents: write
   issues: write
+  models: read   # 무료 AI 추출(GitHub Models)
 
 concurrency:
   group: update
@@ -24,7 +25,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     env:
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 선택. 없으면 규칙 기반 추출만 사용
+      GITHUB_MODELS_TOKEN: ${{ github.token }}              # 무료 AI 추출(GitHub Models). 키 등록 불필요
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 선택(유료). 등록하면 Claude 를 대신 사용
       TRACKER_MODEL: ${{ vars.TRACKER_MODEL || 'claude-opus-5-5' }}
       SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
     steps:
