@@ -300,46 +300,6 @@
    "ai_hash": "5358ff381657b143",
    "last_ok": "2026-12-05T06:44:58+00:00"
   },
-  "enrs": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://enrs2027conference.oa-event.com/",
-     "status": 200,
-     "chars": 3055
-    },
-    {
-     "url": "https://www.enrs-go.org/",
-     "status": 200,
-     "chars": 4208
-    }
-   ],
-   "found": {},
-   "history": [],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
-  "accypn": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://www.accypn.org.au/call-for-abstracts",
-     "status": 404,
-     "error": "HTTP 404"
-    },
-    {
-     "url": "https://www.accypn.org.au/",
-     "status": 200,
-     "chars": 2042
-    }
-   ],
-   "found": {},
-   "history": [],
-   "ai_found": {},
-   "ai_hash": "ac49bc8eef2bea13",
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
   "pas-meeting": {
    "checked_at": "2026-12-05T06:44:58+00:00",
    "pages": [
