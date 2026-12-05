@@ -1,0 +1,1198 @@
+# 추적할 학술대회 목록 (사람이 관리하는 기준 파일)
+#
+# - 날짜는 YYYY-MM-DD, 모르면 null. 추측한 날짜는 넣지 않는다.
+# - needs_review: true  → 검색 발췌로만 확인한 항목. 공식 사이트에서 직접 확인했으면 false 로 바꾼다.
+# - prev_abstract_* → 지난 회차 접수 일정. 다음 회차 일정이 발표되기 전 '예상' 알람을 만드는 데 쓴다.
+# - frequency: annual / biennial / null(불규칙 → 추정하지 않음)
+# - credibility.organizer_type: international_federation / professional_society / university / commercial / unknown
+#
+- id: icn-congress
+  name: ICN Congress
+  acronym: ICN
+  fields:
+  - nursing
+  organizer: 'International Council of Nurses (2027 주관: 대만간호사협회)'
+  homepage: https://icncongress.org/
+  abstract_url: https://icncongress.org/
+  edition: 31회, 2027
+  start_date: '2027-07-08'
+  end_date: '2027-07-11'
+  city: Taipei
+  country: Taiwan
+  format: null
+  abstract_open: null
+  abstract_deadline: '2026-09-30'
+  prev_abstract_open: '2024-08-02'
+  prev_abstract_deadline: '2024-09-30'
+  frequency: biennial
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: 31
+    abstracts_peer_reviewed: true
+    peer_review_note: ICN 초록 작성 웨비나에 평가 기준·심사위원 안내
+    abstracts_published_in: null
+    organizer_notes: 130개국 이상 간호협회의 연맹, WHO 공식 협력 단체
+  sources:
+  - https://www.icn.ch/events/icn-congress-2027-worlds-largest-international-gathering-nurses
+  - https://www.icn.ch/news/registration-now-open-icn-congress-2027-taipei
+  - https://www.icn.ch/news/icn-launches-call-abstracts-congress-2025
+  notes: 2027 초록 접수는 2026-09-30 마감됨. 마감일은 ICN 공식 X 게시물에서 확인(공식 사이트 본문 미확인). ICN 회원 간호협회(대한간호협회 등) 회원만 제출 가능. 다음 회차는 2029년.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: sigma-inrc
+  name: Sigma International Nursing Research Congress
+  acronym: Sigma INRC
+  fields:
+  - nursing
+  organizer: Sigma Theta Tau International Honor Society of Nursing
+  homepage: https://www.sigmanursing.org/events/international-nursing-research-congress
+  abstract_url: https://www.sigmanursing.org/connect-engage/meetings-events/congress/abstracts
+  edition: 38회, 2027
+  start_date: '2027-07-16'
+  end_date: '2027-07-18'
+  city: Dublin
+  country: Ireland
+  format: null
+  abstract_open: '2026-07-31'
+  abstract_deadline: '2026-09-13'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2025-11-14'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 38
+    abstracts_peer_reviewed: true
+    peer_review_note: 심사 후 채택/불채택 통보
+    abstracts_published_in: Sigma Repository (공개 저장소, 색인 학술지는 아님)
+    organizer_notes: 1922년 창립, 100여 개국에 지부를 둔 간호 명예학회
+  sources:
+  - https://www.sigmanursing.org/events/38th-international-nursing-research-congress
+  - https://www.sigmanursing.org/events/international-nursing-research-congress
+  notes: 2027 접수 마감됨. 접수 시작일(7/31)은 지부 사이트 기준. 올해 일정이 작년보다 약 두 달 앞당겨졌으므로 다음 회차 추정 오차가 클 수 있음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: sigma-convention
+  name: Sigma Biennial Convention
+  acronym: Sigma Convention
+  fields:
+  - nursing
+  organizer: Sigma Theta Tau International Honor Society of Nursing
+  homepage: https://www.sigmanursing.org/events/biennial-convention
+  abstract_url: https://www.sigmanursing.org/connect-engage/meetings-events/convention/abstracts
+  edition: 49회, 2027
+  start_date: '2027-10-29'
+  end_date: '2027-11-01'
+  city: Denver
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: '2026-12-11'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2024-12-10'
+  frequency: biennial
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 49
+    abstracts_peer_reviewed: true
+    peer_review_note: 심사 절차 있음(이번 회차 문구는 미확인)
+    abstracts_published_in: Sigma Repository (공개 저장소, 색인 학술지는 아님)
+    organizer_notes: 1922년 창립, 100여 개국에 지부를 둔 간호 명예학회
+  sources:
+  - https://www.sigmanursing.org/events/biennial-convention
+  - https://www.sigmanursing.org/connect-engage/meetings-events/convention/abstracts
+  notes: 현재 접수 중. 마감 2026-12-11(금). 지난 회차는 11/26에서 12/10으로 연장된 바 있음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: eafons
+  name: East Asian Forum of Nursing Scholars
+  acronym: EAFONS
+  fields:
+  - nursing
+  organizer: 'EAFONS (2027 주관: Mahidol University 간호대학)'
+  homepage: https://ns.mahidol.ac.th/eafons2027/
+  abstract_url: https://ns.mahidol.ac.th/eafons2027/abstract.html
+  edition: 30회, 2027
+  start_date: '2027-02-18'
+  end_date: '2027-02-19'
+  city: Bangkok
+  country: Thailand
+  format: null
+  abstract_open: null
+  abstract_deadline: '2026-11-15'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2025-11-15'
+  frequency: annual
+  credibility:
+    organizer_type: university
+    first_held_year: 1997
+    edition_count: 30
+    abstracts_peer_reviewed: true
+    peer_review_note: Scientific Committee 가 모든 초록 심사
+    abstracts_published_in: null
+    organizer_notes: 동아시아 간호학 박사과정 대학들의 포럼, 1997년 시작, 주요 간호대학이 돌아가며 개최
+  sources:
+  - https://ns.mahidol.ac.th/eafons2027/
+  - https://ns.mahidol.ac.th/eafons2027/abstract.html
+  notes: 2027 접수 마감됨(10/31에서 11/15로 연장). 매년 주관 대학과 사이트 주소가 바뀌므로 2028 회차는 주소를 새로 넣어야 함.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: ifnc
+  name: International Family Nursing Conference
+  acronym: IFNC
+  fields:
+  - nursing
+  - pediatrics
+  organizer: International Family Nursing Association (IFNA)
+  homepage: https://internationalfamilynursing.org/
+  abstract_url: https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/
+  edition: 18회, 2027
+  start_date: '2027-07-20'
+  end_date: '2027-07-23'
+  city: Porto
+  country: Portugal
+  format: hybrid
+  abstract_open: null
+  abstract_deadline: '2026-09-01'
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: biennial
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 18
+    abstracts_peer_reviewed: true
+    peer_review_note: 과학적 가치에 대한 블라인드 심사(17회 공고 기준)
+    abstracts_published_in: Journal of Family Nursing (SAGE) 부록
+    organizer_notes: 가족간호 국제 학술단체, Journal of Family Nursing 과 제휴
+  sources:
+  - https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/
+  - https://doi.org/10.1177/10748407251377195
+  notes: 2027 접수 마감됨. 지난 회차에는 1월에 late-breaking 초록 접수가 있었으므로 2027년 1월 전후 공지를 확인할 것(미발표).
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: rcn-inrc
+  name: RCN International Nursing Research Conference
+  acronym: RCN INRC
+  fields:
+  - nursing
+  organizer: Royal College of Nursing (Research Forum)
+  homepage: https://www.rcn.org.uk/Get-Involved/Forums/Research-Forum/Events
+  abstract_url: https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927
+  edition: '2027'
+  start_date: '2027-09-07'
+  end_date: '2027-09-09'
+  city: Sheffield
+  country: United Kingdom
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: true
+    peer_review_note: 초록 선정 기준 공개, 과학위원회 심사
+    abstracts_published_in: RCN Book of Abstracts (색인 학술지 아님)
+    organizer_notes: 영국 간호 전문직 단체
+  sources:
+  - https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927
+  notes: 개최일·도시는 검색 발췌 1건에만 근거해 신뢰도가 낮음. 2027 초록 공고 미발표(예년 기준 12월~3월 사이 예상).
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: icn-npapn
+  name: ICN NP/APN Network Conference
+  acronym: ICN NP/APN
+  fields:
+  - nursing
+  organizer: 'ICN NP/APN Network (2028 주관: New Zealand Nurses Organisation)'
+  homepage: https://www.icn.ch/who-we-are/npapn-network
+  abstract_url: https://icnnpapnnetwork.wildapricot.org/page-1075375
+  edition: 15회, 2028
+  start_date: null
+  end_date: null
+  city: Wellington
+  country: New Zealand
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: '2025-06-16'
+  prev_abstract_deadline: '2025-10-15'
+  frequency: biennial
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: 15
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: ICN 공식 전문간호사 네트워크
+  sources:
+  - https://www.icn.ch/news/nashville-conference-closes-undeniable-global-truth-advanced-practice-nursing-must-be-health
+  notes: 2027년에는 열리지 않음. 2028년 9월 웰링턴 개최만 발표, 정확한 날짜·초록 공고 미발표.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: coinn
+  name: Council of International Neonatal Nurses Conference
+  acronym: COINN
+  fields:
+  - nursing
+  - pediatrics
+  organizer: Council of International Neonatal Nurses
+  homepage: https://www.coinnurses.org/
+  abstract_url: https://www.coinnurses.org/
+  edition: '2029'
+  start_date: null
+  end_date: null
+  city: Utsunomiya
+  country: Japan
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: '2025-12-15'
+  frequency: null
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: 13
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 신생아 간호사와 각국 신생아간호학회를 대표하는 국제 단체
+  sources:
+  - https://www.coinnurses.org/post/23-countries-one-shared-purpose-highlights-from-coinn-darwin-2026
+  notes: 다음 대회는 2029년 3월 일본 우쓰노미야로만 발표됨. 개최 간격이 불규칙해 추정하지 않음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: nann
+  name: NANN Annual Conference
+  acronym: NANN
+  fields:
+  - nursing
+  - pediatrics
+  organizer: National Association of Neonatal Nurses (미국)
+  homepage: https://nann.org/
+  abstract_url: https://nann.org/education/submit-abstract/
+  edition: 43회, 2027
+  start_date: '2027-10-06'
+  end_date: '2027-10-08'
+  city: Las Vegas
+  country: USA
+  format: null
+  abstract_open: '2026-10-01'
+  abstract_deadline: '2027-01-05'
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 43
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 미국 신생아 간호사 전문 단체, Advances in Neonatal Care 발행
+  sources:
+  - https://nann.org/education/submit-abstract/
+  - https://nann.org/education/past-conferences/
+  notes: 현재 접수 중. 마감 2027-01-05. 미국 국내 학회이나 해외 제출 가능. 공식 페이지에 10/5~8 과 10/6~8 이 함께 적혀 있음(5일은 사전 행사로 보임).
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: spn
+  name: Society of Pediatric Nurses Annual Conference
+  acronym: SPN
+  fields:
+  - nursing
+  - pediatrics
+  organizer: Society of Pediatric Nurses (미국)
+  homepage: https://www.pedsnurses.org/annual-conference
+  abstract_url: https://www.pedsnurses.org/abstract-submission
+  edition: 37회, 2027
+  start_date: '2027-04-22'
+  end_date: '2027-04-24'
+  city: San Diego
+  country: USA
+  format: null
+  abstract_open: '2026-07-20'
+  abstract_deadline: '2026-10-16'
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 37
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 미국 아동간호사 전문 학회, Journal of Pediatric Nursing 이 공식 학술지
+  sources:
+  - https://www.pedsnurses.org/abstract-submission
+  - https://www.pedsnurses.org/calendar-of-events
+  notes: 2027 접수 마감됨. 올해는 late-breaking 접수 없음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: pnae-congress
+  name: PNAE Congress on Paediatric Nursing
+  acronym: PNAE
+  fields:
+  - nursing
+  - pediatrics
+  organizer: 'Paediatric Nursing Associations of Europe (2028 주관: 영국 RCN)'
+  homepage: https://pnae.eu/
+  abstract_url: https://pnae.eu/pnae-congresses/
+  edition: 8회, 2028
+  start_date: '2028-06-20'
+  end_date: '2028-06-21'
+  city: London
+  country: United Kingdom
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: '2025-11-30'
+  frequency: biennial
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: 8
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 유럽 각국 아동간호학회의 연합체
+  sources:
+  - https://pnae.eu/
+  - https://pnae.eu/7th-pnae-congress-2026/
+  notes: 2027년에는 열리지 않음. 2028 초록 공고 미발표. 지난 회차 마감은 9/30에서 두 번 연장돼 11/30 이었음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: enrs
+  name: ENRS Annual Scientific Sessions
+  acronym: ENRS
+  fields:
+  - nursing
+  organizer: Eastern Nursing Research Society (미국)
+  homepage: https://www.enrs-go.org/
+  abstract_url: https://enrs2027conference.oa-event.com/
+  edition: 39회, 2027
+  start_date: '2027-03-31'
+  end_date: '2027-04-02'
+  city: Philadelphia
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: '2026-10-28'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2025-10-16'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 39
+    abstracts_peer_reviewed: true
+    peer_review_note: 학회 지침서 제목이 'Peer-Reviewed Paper and Poster Abstracts'
+    abstracts_published_in: null
+    organizer_notes: 미국 동부 지역 간호연구학회
+  sources:
+  - https://www.enrs-go.org/president-s-message
+  - https://enrs2027conference.oa-event.com/
+  notes: 2027 접수 마감됨. 미국 지역 학회.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: accypn
+  name: ACCYPN Conference
+  acronym: ACCYPN
+  fields:
+  - nursing
+  - pediatrics
+  organizer: Australian College of Children and Young People's Nurses
+  homepage: https://www.accypn.org.au/
+  abstract_url: https://www.accypn.org.au/call-for-abstracts
+  edition: '2027'
+  start_date: null
+  end_date: null
+  city: null
+  country: Australia
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: '2025-12-17'
+  prev_abstract_deadline: null
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: true
+    peer_review_note: 동일 가중 기준으로 초록 채점
+    abstracts_published_in: Conference Book of Abstracts (색인 아님)
+    organizer_notes: 호주 아동·청소년 간호사 전문 단체
+  sources:
+  - https://www.accypn.org.au/call-for-abstracts
+  notes: 2027 대회 미발표. 개최 주기는 확인하지 못해 연 1회로 가정함.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: pas-meeting
+  name: Pediatric Academic Societies Meeting
+  acronym: PAS
+  fields:
+  - pediatrics
+  organizer: Pediatric Academic Societies (APS·SPR·APA·AAP 연합)
+  homepage: https://www.pas-meeting.org/
+  abstract_url: https://www.pas-meeting.org/2027-abstracts/
+  edition: 98회, 2027
+  start_date: '2027-04-30'
+  end_date: '2027-05-03'
+  city: Minneapolis
+  country: USA
+  format: null
+  abstract_open: '2026-08-12'
+  abstract_deadline: '2026-11-02'
+  prev_abstract_open: '2025-08-15'
+  prev_abstract_deadline: '2025-11-03'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 98
+    abstracts_peer_reviewed: true
+    peer_review_note: 초록 심사(11월)와 선정(12월) 단계가 주요 일정에 명시
+    abstracts_published_in: null
+    organizer_notes: 북미 4대 소아과 학술단체의 연합 학술대회, 소아 연구 분야 최대 규모
+  sources:
+  - https://www.pas-meeting.org/2027-key-dates/
+  - https://www.pas-meeting.org/2027-abstracts/
+  notes: 2027 접수 마감됨(11/2). 2027년에는 late-breaker 없음. 2028 접수는 예년 기준 8~11월 예상.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: eaps-congress
+  name: Congress of the European Academy of Paediatric Societies
+  acronym: EAPS
+  fields:
+  - pediatrics
+  - nursing
+  organizer: European Academy of Paediatric Societies (EAP·ESPR·ESPNIC), 사무국 Kenes
+  homepage: https://eaps2027.kenes.com/
+  abstract_url: https://eaps2027.kenes.com/
+  edition: 13회, 2027
+  start_date: '2027-09-16'
+  end_date: '2027-09-19'
+  city: Berlin
+  country: Germany
+  format: hybrid
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: '2026-04-15'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 13
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: European Journal of Pediatrics (2026 회차 기준)
+    organizer_notes: 유럽 3대 소아과 학술단체의 연합 학술대회, 간호 트랙 있음
+  sources:
+  - https://eaps2027.kenes.com/
+  - https://eaps.kenes.com/abstract-guidelines-submission/
+  notes: 2027 초록 일정 미발표('Coming soon'). 지난 회차 마감 4/15 는 연장된 날짜일 수 있음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: espnic-congress
+  name: ESPNIC Congress
+  acronym: ESPNIC
+  fields:
+  - pediatrics
+  - nursing
+  organizer: European Society of Paediatric and Neonatal Intensive Care
+  homepage: https://www.mcascientificevents.eu/espnic/
+  abstract_url: https://www.mcascientificevents.eu/espnic/welcome/
+  edition: 36회, 2027
+  start_date: '2027-06-15'
+  end_date: '2027-06-18'
+  city: Budapest
+  country: Hungary
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 36
+    abstracts_peer_reviewed: true
+    peer_review_note: 집행위·과학위가 지정한 심사자가 모든 초록 동료심사(2026 회차 기준)
+    abstracts_published_in: null
+    organizer_notes: 유럽 소아·신생아 중환자의학회, 간호 분과 활발
+  sources:
+  - https://www.mcascientificevents.eu/espnic/
+  - https://www.mcascientificevents.eu/espnic/welcome/
+  notes: 초록 제출 링크는 열려 있으나 마감일을 확인하지 못함. 비공식 목록에는 2027-02-01 마감으로 나오나 공식 확인 전이라 넣지 않음. 직접 확인 권장.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: ipa-congress
+  name: International Pediatric Association Congress
+  acronym: IPA
+  fields:
+  - pediatrics
+  organizer: 'International Pediatric Association (2027 주관: Rwanda Paediatric Association)'
+  homepage: https://ipacongress.org/kigali/index.php
+  abstract_url: https://ipacongress.org/kigali/index.php
+  edition: 32회, 2027
+  start_date: null
+  end_date: null
+  city: Kigali
+  country: Rwanda
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: biennial
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: 32
+    abstracts_peer_reviewed: true
+    peer_review_note: Scientific Committee 가 모든 제출물 동료심사
+    abstracts_published_in: null
+    organizer_notes: 각국 소아과학회의 세계 연맹, WHO·UNICEF 공식 협력
+  sources:
+  - https://ipacongress.org/kigali/index.php
+  - https://www.ipa-world.org/
+  notes: 공식 사이트 안에서 개최일이 2027-09-11~13 과 09-10~12 로 엇갈려 비워 둠. 초록 포털 일정 미발표.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: aap-nce
+  name: AAP National Conference & Exhibition
+  acronym: AAP NCE
+  fields:
+  - pediatrics
+  organizer: American Academy of Pediatrics
+  homepage: https://aapexperience.org/
+  abstract_url: https://aapexperience.org/abstracts/
+  edition: '2027'
+  start_date: '2027-10-15'
+  end_date: '2027-10-19'
+  city: Chicago
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: '2027-04-09'
+  prev_abstract_open: '2026-02-06'
+  prev_abstract_deadline: '2026-04-10'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 미국 소아과 의사 전문 단체(회원 약 6만 7천 명)
+  sources:
+  - https://aapexperience.org/abstracts/
+  - https://aapexperience.org/future-dates/
+  notes: 공식 페이지에 '2027년 2월 접수 시작, 4/9 마감'으로 안내(시작 날짜는 미정). 분과별 프로그램에 제출하는 방식이므로 간호사 제출 자격을 확인할 것.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: wfpiccs-congress
+  name: WFPICCS World Congress
+  acronym: WFPICCS
+  fields:
+  - pediatrics
+  - nursing
+  organizer: World Federation of Pediatric Intensive and Critical Care Societies
+  homepage: https://wfpiccs.org/
+  abstract_url: https://wfpiccs.org/wfpiccs-congresses/
+  edition: '2028'
+  start_date: null
+  end_date: null
+  city: null
+  country: null
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: '2026-05-01'
+  frequency: biennial
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 각국 소아·신생아 중환자의학회의 세계 연맹
+  sources:
+  - https://wfpiccs.org/wfpiccs-congresses/
+  notes: 2028 개최지·일정 미발표. 지난 회차 마감은 2/1에서 5/1로 연장됐음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: jens-congress
+  name: Congress of joint European Neonatal Societies
+  acronym: jENS
+  fields:
+  - pediatrics
+  - nursing
+  organizer: ESPR·UENPS·GFCNI, 사무국 MCA Scientific Events
+  homepage: https://www.mcascientificevents.eu/jens/
+  abstract_url: https://www.mcascientificevents.eu/jens/abstract-submission/
+  edition: 7회, 2027
+  start_date: '2027-09-21'
+  end_date: '2027-09-25'
+  city: Bilbao
+  country: Spain
+  format: null
+  abstract_open: '2026-07-21'
+  abstract_deadline: '2027-03-31'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2025-05-18'
+  frequency: biennial
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 7
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 유럽 신생아 연구·주산기 학회와 환자 단체의 연합 학술대회
+  sources:
+  - https://mcascientificevents.eu/jens/abstract-submission/
+  - https://www.mcascientificevents.eu/jens/welcome/
+  notes: 현재 접수 중. 마감 2027-03-31. 일부 목록 사이트의 '베오그라드/10월'은 2025년 정보이므로 무시.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: rcpch-conference
+  name: RCPCH Conference
+  acronym: RCPCH
+  fields:
+  - pediatrics
+  organizer: Royal College of Paediatrics and Child Health (영국)
+  homepage: https://conference.rcpch.ac.uk/
+  abstract_url: https://www.rcpch.ac.uk/news-events/rcpch-conference/abstract-guidelines
+  edition: '2027'
+  start_date: '2027-05-19'
+  end_date: '2027-05-21'
+  city: Liverpool
+  country: United Kingdom
+  format: hybrid
+  abstract_open: null
+  abstract_deadline: '2026-09-06'
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: Archives of Disease in Childhood (온라인 부록)
+    organizer_notes: 영국 소아과 수련과 기준을 관장하는 왕립학회
+  sources:
+  - https://www.rcpch.ac.uk/news-events/rcpch-conference/abstract-guidelines
+  - https://conference.rcpch.ac.uk/
+  notes: 2027 접수 마감됨(9/6). 접수는 7월 말경 시작됐으나 정확한 날짜 미확인.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: hot-topics-neonatology
+  name: Hot Topics in Neonatology
+  acronym: HTN
+  fields:
+  - pediatrics
+  organizer: Nemours Children's Health
+  homepage: https://hottopicsinneonatology.nemours.org/
+  abstract_url: https://hottopicsinneonatology.nemours.org/posters-abstracts.html
+  edition: '2027'
+  start_date: '2027-12-05'
+  end_date: '2027-12-08'
+  city: null
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: '2026-04-03'
+  prev_abstract_deadline: '2026-10-02'
+  frequency: annual
+  credibility:
+    organizer_type: university
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 미국 비영리 소아병원 체계가 운영하는 신생아학 학술대회
+  sources:
+  - https://hottopicsinneonatology.nemours.org/posters-abstracts.html
+  - https://hottopicsinneonatology.nemours.org/
+  notes: 포스터 초록만 접수. 2027 초록 일정 미발표.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: eap-congress
+  name: EAP Congress and MasterCourse
+  acronym: EAP
+  fields:
+  - pediatrics
+  organizer: European Academy of Paediatrics (UEMS 소아과 분과)
+  homepage: https://eap-congress.org/
+  abstract_url: https://eap-congress.org/abstracts/
+  edition: 10회, 2027
+  start_date: '2027-05-20'
+  end_date: '2027-05-23'
+  city: Barcelona
+  country: Spain
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: null
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 10
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: Acta Paediatrica
+    organizer_notes: 유럽전문의연합(UEMS) 소아과 분과이자 EAPS 공동 창립 단체
+  sources:
+  - https://eap-congress.org/
+  - https://eap-congress.org/abstracts/
+  notes: 공식 X 계정에 초록 접수 중이라고 나오나 마감일을 확인하지 못함. 직접 확인 권장. EAPS 와는 다른 학회.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: aspr-congress
+  name: Congress of the Asian Society for Pediatric Research
+  acronym: ASPR
+  fields:
+  - pediatrics
+  organizer: Asian Society for Pediatric Research
+  homepage: https://www.congre.co.jp/aspr2027/
+  abstract_url: https://www.congre.co.jp/aspr2027/
+  edition: 20회, 2027
+  start_date: '2027-04-27'
+  end_date: '2027-04-29'
+  city: Kyoto
+  country: Japan
+  format: null
+  abstract_open: null
+  abstract_deadline: '2026-11-30'
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 20
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 아시아 소아 연구 학회(미국 SPR·유럽 ESPR 에 대응)
+  sources:
+  - https://www.congre.co.jp/aspr2027/
+  notes: 2027 접수 마감됨(11/30 연장 마감). 검색 발췌 1건에만 근거한 항목. 매년 개최지와 사이트 주소가 바뀜.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: apcp
+  name: Asia Pacific Congress of Pediatrics
+  acronym: APCP
+  fields:
+  - pediatrics
+  organizer: Asia Pacific Pediatric Association (APPA)
+  homepage: https://a-p-p-a.org/
+  abstract_url: https://a-p-p-a.org/
+  edition: 20회, 2028
+  start_date: null
+  end_date: null
+  city: null
+  country: Thailand
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: biennial
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: 20
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 아시아·태평양 각국 소아과학회의 연맹, IPA 가맹
+  sources:
+  - https://a-p-p-a.org/
+  notes: 2028년 태국 개최만 확정. 날짜·도시·초록 일정 미발표.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: amia-annual
+  name: AMIA Annual Symposium
+  acronym: AMIA
+  fields:
+  - digital
+  organizer: American Medical Informatics Association
+  homepage: https://amia.org/education-events/annual-symposium
+  abstract_url: https://amia.org/education-events/annual-symposium
+  edition: '2027'
+  start_date: '2027-11-06'
+  end_date: '2027-11-10'
+  city: San Diego
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: '2026-03-10'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: true
+    peer_review_note: 논문·구연 초록·포스터 모두 심사
+    abstracts_published_in: AMIA Annual Symposium Proceedings (PubMed Central 수록, 이번 조사에서 재확인은 못함)
+    organizer_notes: 미국 의료정보학 대표 학술단체, JAMIA 발행
+  sources:
+  - https://amia.org/education-events/annual-symposium
+  - https://amia.org/education-events/amia-2026-annual-symposium/call-participation
+  notes: 2027 공고 미발표. 지난 회차 3/10 은 논문 원고 마감으로 표기돼 있어 포스터·구연 초록 마감과 다를 수 있음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: amia-amplify
+  name: AMIA Amplify Informatics Conference (Informatics Summit + Clinical Informatics Conference)
+  acronym: AMIA Amplify
+  fields:
+  - digital
+  organizer: American Medical Informatics Association
+  homepage: https://amia.org/education-events/2027-amplify-informatics-conference
+  abstract_url: https://amia.org/education-events/2027-amplify-informatics-conference/summit-proposals
+  edition: '2027'
+  start_date: '2027-04-12'
+  end_date: '2027-04-15'
+  city: Atlanta
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: '2026-09-03'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2025-12-02'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: true
+    peer_review_note: 심사위원 모집 후 제안서 심사
+    abstracts_published_in: null
+    organizer_notes: 미국 의료정보학 대표 학술단체
+  sources:
+  - https://amia.org/education-events/2027-amplify-informatics-conference
+  - https://amia.org/education-events/2027-amplify-informatics-conference/summit-proposals
+  notes: 2027 접수 마감됨(9/3). 지난 회차 마감(12/2)과 차이가 커서 다음 회차 추정 오차가 클 수 있음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: medinfo
+  name: MEDINFO – World Congress on Medical and Health Informatics
+  acronym: MEDINFO
+  fields:
+  - digital
+  organizer: International Medical Informatics Association (IMIA)
+  homepage: https://www.medinfo-2027.org/
+  abstract_url: https://www.medinfo-2027.org/abstracts.php
+  edition: 21회, 2027
+  start_date: '2027-08-29'
+  end_date: '2027-09-02'
+  city: Dubai
+  country: United Arab Emirates
+  format: hybrid
+  abstract_open: '2026-11-10'
+  abstract_deadline: '2027-01-31'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2025-01-10'
+  frequency: biennial
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: 21
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 세계 의료정보학 연맹(WHO 협력 NGO)의 대표 학술대회
+  sources:
+  - https://www.medinfo-2027.org/
+  - https://www.medinfo-2027.org/abstracts.php
+  notes: 현재 접수 중. 논문·포스터·패널·워크숍 마감 2027-01-31. IMIA 페이지에는 개최일이 8/30~9/4 로 다르게 적혀 있음. 과거 프로시딩은 Studies in Health Technology and Informatics 에 실렸으나 2027 은 미확인.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: mie
+  name: Medical Informatics Europe
+  acronym: MIE
+  fields:
+  - digital
+  organizer: European Federation for Medical Informatics (EFMI)
+  homepage: https://mie2027.efmi.org/
+  abstract_url: https://mie2027.efmi.org/call-for-papers
+  edition: 37회, 2027
+  start_date: '2027-04-26'
+  end_date: '2027-04-30'
+  city: Tallinn
+  country: Estonia
+  format: null
+  abstract_open: '2026-09-08'
+  abstract_deadline: '2026-11-03'
+  prev_abstract_open: '2025-07-01'
+  prev_abstract_deadline: '2025-11-03'
+  frequency: annual
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: 37
+    abstracts_peer_reviewed: true
+    peer_review_note: 채택 논문 동료심사 명시
+    abstracts_published_in: Studies in Health Technology and Informatics (IOS Press, 오픈액세스)
+    organizer_notes: 유럽 각국 의료정보학회의 연맹, 1976년 창립
+  sources:
+  - https://mie2027.efmi.org/call-for-papers
+  - https://mie2027.efmi.org/programme/key-dates
+  notes: 논문·단신·포스터는 마감됨(11/3 연장 마감). 패널·워크숍·튜토리얼·데모는 2027-01-26 까지 접수. 매년 사이트 주소가 바뀜.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: ni
+  name: International Congress on Nursing Informatics
+  acronym: NI
+  fields:
+  - digital
+  - nursing
+  organizer: 'IMIA Nursing Informatics (2028 주관: AMIA)'
+  homepage: https://amia.org/education-events/nursing-informatics-2028
+  abstract_url: https://amia.org/education-events/nursing-informatics-2028
+  edition: '2028'
+  start_date: null
+  end_date: null
+  city: Las Vegas
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: null
+  credibility:
+    organizer_type: international_federation
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: IMIA 간호정보학 분과가 여는 간호정보학 분야 대표 국제학술대회
+  sources:
+  - https://amia.org/education-events/nursing-informatics-2028
+  notes: 2028년 11월 라스베이거스 개최만 발표. 정확한 날짜·초록 공고 미발표. 2027년에는 열리지 않음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: ieee-ichi
+  name: IEEE International Conference on Healthcare Informatics
+  acronym: IEEE ICHI
+  fields:
+  - digital
+  organizer: IEEE Computer Society
+  homepage: https://ichi2027.github.io/ICHI2027/
+  abstract_url: https://ichi2027.github.io/ICHI2027/
+  edition: 15회, 2027
+  start_date: null
+  end_date: null
+  city: Washington, DC
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: '2027-01-30'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2026-01-31'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 15
+    abstracts_peer_reviewed: true
+    peer_review_note: 본 트랙 이중맹검 심사(2026 기준)
+    abstracts_published_in: IEEE Xplore 프로시딩
+    organizer_notes: IEEE Computer Society 의 의료정보학 학술대회
+  sources:
+  - https://ichi2027.github.io/ICHI2027/
+  notes: 2027-01-30 은 포스터·데모 마감. 정규 논문은 초록 1/25, 전문 2/1. 개최일이 공식 사이트에서 6/21~24 와 '7월(미정)'으로 엇갈려 비워 둠. 이름이 같은 WASET 'ICHI' 는 무관한 약탈적 학회이니 주의.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: ieee-icdh
+  name: IEEE International Conference on Digital Health
+  acronym: IEEE ICDH
+  fields:
+  - digital
+  organizer: IEEE Computer Society (IEEE World Congress on SERVICES)
+  homepage: https://services.conferences.computer.org/2026/icdh/
+  abstract_url: https://services.conferences.computer.org/2026/icdh/icdh-call-for-papers/
+  edition: '2027'
+  start_date: null
+  end_date: null
+  city: null
+  country: null
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: '2026-04-11'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: true
+    peer_review_note: 모든 원고를 3인 이상이 심사(2026 공고)
+    abstracts_published_in: IEEE Xplore 프로시딩
+    organizer_notes: IEEE Computer Society 주관
+  sources:
+  - https://services.conferences.computer.org/2026/icdh/icdh-call-for-papers/
+  notes: 2027 공식 페이지를 찾지 못해 2026 주소를 넣어 둠. 초록 전용 트랙 없이 전문(full paper)만 받음. 이름이 비슷한 WASET 학회 주의.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: isrii
+  name: ISRII Scientific Meeting
+  acronym: ISRII
+  fields:
+  - digital
+  organizer: International Society for Research on Internet Interventions
+  homepage: https://isrii.org/
+  abstract_url: https://isrii.org/event/isriis-15th-scientific-meeting/
+  edition: 15회, 2027
+  start_date: '2027-09-20'
+  end_date: '2027-09-23'
+  city: Aarhus
+  country: Denmark
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: '2026-03-31'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 15
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 디지털·인터넷 중재 연구 학술단체, 공식 학술지 Internet Interventions
+  sources:
+  - https://isrii.org/event/isriis-15th-scientific-meeting/
+  - https://isrii.org/14thscientificmeeting/
+  notes: 2027 초록 공고 미발표. 개최 간격이 12~18개월로 일정하지 않아 추정 오차가 클 수 있음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: chil
+  name: Conference on Health, Inference, and Learning
+  acronym: CHIL
+  fields:
+  - digital
+  organizer: Association for Health Learning and Inference (AHLI)
+  homepage: https://chil.ahli.cc/
+  abstract_url: https://chil.ahli.cc/submit/call-for-papers/
+  edition: 8회, 2027
+  start_date: '2027-06-28'
+  end_date: '2027-06-30'
+  city: Chicago
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: '2027-02-03'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2026-02-04'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 8
+    abstracts_peer_reviewed: true
+    peer_review_note: OpenReview 로 전문 심사
+    abstracts_published_in: Proceedings of Machine Learning Research (이번 조사에서 재확인은 못함)
+    organizer_notes: CHIL 과 ML4H 를 여는 비영리 학술단체
+  sources:
+  - https://chil.ahli.cc/
+  - https://chil.ahli.cc/submit/call-for-papers/
+  notes: 초록이 아니라 전문(8~10쪽) 마감. 기계학습 중심이라 AI/ML 연구가 아니면 적합도가 낮음.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: sbm
+  name: Society of Behavioral Medicine Annual Meeting
+  acronym: SBM
+  fields:
+  - digital
+  organizer: Society of Behavioral Medicine
+  homepage: https://www.sbm.org/events/annual-meeting
+  abstract_url: https://www.sbm.org/events/annual-meeting/program/abstracts
+  edition: 48회, 2027
+  start_date: '2027-04-14'
+  end_date: '2027-04-17'
+  city: Atlanta
+  country: USA
+  format: null
+  abstract_open: '2026-07-08'
+  abstract_deadline: '2026-09-04'
+  prev_abstract_open: null
+  prev_abstract_deadline: '2025-09-05'
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: 48
+    abstracts_peer_reviewed: true
+    peer_review_note: 심사 후 채택/불채택 통보
+    abstracts_published_in: Annals of Behavioral Medicine (부록)
+    organizer_notes: 미국 행동의학회, 디지털 헬스 주제 영역 운영
+  sources:
+  - https://www.sbm.org/events/annual-meeting/about/important-dates
+  - https://www.sbm.org/events/annual-meeting/program/abstracts
+  notes: 2027 접수 모두 마감됨(정규 9/4, Rapid Communication 포스터 11/18).
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: ania
+  name: ANIA Annual Conference
+  acronym: ANIA
+  fields:
+  - digital
+  - nursing
+  organizer: American Nursing Informatics Association
+  homepage: https://www.ania.org/events/2027-ania-annual-conference
+  abstract_url: https://www.ania.org/events/2027-ania-annual-conference
+  edition: '2027'
+  start_date: '2027-03-11'
+  end_date: '2027-03-13'
+  city: San Francisco
+  country: USA
+  format: null
+  abstract_open: null
+  abstract_deadline: '2026-10-26'
+  prev_abstract_open: null
+  prev_abstract_deadline: null
+  frequency: annual
+  credibility:
+    organizer_type: professional_society
+    first_held_year: null
+    edition_count: null
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 미국 간호정보학 전문 단체
+  sources:
+  - https://www.ania.org/events/2027-ania-annual-conference
+  notes: 2027 포스터 초록 마감됨(10/26). 연구보다 실무 중심 학회.
+  verified_on: '2026-12-05'
+  needs_review: true

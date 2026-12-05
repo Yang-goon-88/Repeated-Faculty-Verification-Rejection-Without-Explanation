@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>국외 학술대회 초록 일정</title>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1c1b19;--sub:#6a675f;--line:#e2dfd6;--accent:#1f5f8b;
+--ok:#1d7a4f;--warn:#a8650b;--bad:#b3261e;--est:#6b4fa3;--chip:#eceae3}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--card:#1f1f1c;--ink:#ecebe6;--sub:#a3a097;
+--line:#34332e;--accent:#7db8de;--ok:#63c596;--warn:#e0a44a;--bad:#f08379;--est:#b6a0e6;--chip:#2a2a26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:16px;margin:30px 0 10px}
+.sub{color:var(--sub);font-size:13px}
+a{color:var(--accent)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 6px}
+button,input{font:inherit;color:inherit}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 13px;cursor:pointer;font-size:13px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search]{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 10px;min-width:180px;flex:1}
+.sublink{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:8px 14px;text-decoration:none;font-weight:600;font-size:14px}
+@media (prefers-color-scheme:dark){.sublink{color:#10202b}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.howto{margin-top:10px;font-size:13px;color:var(--sub)}.howto code{user-select:all;background:var(--chip);padding:2px 6px;border-radius:5px;word-break:break-all}
+ul.up{list-style:none;margin:0;padding:0}
+ul.up li{display:flex;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);align-items:baseline;flex-wrap:wrap}
+ul.up li:last-child{border:0}
+.when{font-variant-numeric:tabular-nums;min-width:150px}.dd{color:var(--sub);font-size:12px;margin-left:6px}
+.conf{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden}
+.conf summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:6px 14px}
+.conf summary::-webkit-details-marker{display:none}
+.name{font-weight:650;font-size:16px}.name small{font-weight:400;color:var(--sub);margin-left:6px}
+.meta{color:var(--sub);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;grid-column:1/-1;margin-top:6px}
+.cell{background:var(--bg);border-radius:8px;padding:8px 10px}
+.cell b{display:block;font-size:11px;color:var(--sub);font-weight:600;letter-spacing:.02em}
+.cell span{font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:11px;border-radius:5px;padding:1px 6px;margin-left:5px;background:var(--chip);color:var(--sub);white-space:nowrap}
+.tag.ok{color:var(--ok)}.tag.warn{color:var(--warn)}.tag.bad{color:var(--bad)}.tag.est{color:var(--est)}
+.grade{font-weight:700;border-radius:8px;padding:4px 10px;font-size:13px;white-space:nowrap;align-self:start;border:1.5px solid currentColor}
+.grade.A{color:var(--ok)}.grade.B{color:var(--accent)}.grade.C{color:var(--warn)}.grade.D,.grade.위험{color:var(--bad)}
+.body{padding:0 16px 16px;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+td,th{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--sub);font-weight:600}
+.note{font-size:13px;margin:10px 0;padding:8px 10px;background:var(--bg);border-radius:8px}
+.alert{border-left:3px solid var(--bad)}
+footer{margin-top:36px;color:var(--sub);font-size:12px}
+</style>
+</head>
+<body>
+<main>
+<h1>국외 학술대회 초록 일정</h1>
+<div class="sub" id="stamp"></div>
+
+<div class="box" style="margin-top:16px">
+  <a class="sublink" id="webcal" href="calendar.ics">캘린더 구독하기</a>
+  <span class="sub" style="margin-left:8px">초록 접수 시작 1달 전·1주 전·당일, 마감 1주 전·하루 전·당일 알람이 캘린더에 들어옵니다.</span>
+  <div class="howto">
+    구글 캘린더: 왼쪽 '다른 캘린더 +' → 'URL로 추가'에 붙여넣기 → <code id="icsurl"></code><br>
+    구글 캘린더는 구독 캘린더의 알림을 따로 켜야 합니다: 캘린더 설정 → 이 캘린더 → '종일 일정 알림' 추가. 아이폰·맥 캘린더는 버튼을 누르면 당일 오전 9시 알림까지 함께 구독됩니다.
+  </div>
+</div>
+
+<h2>앞으로 60일 안의 알람</h2>
+<div class="box"><ul class="up" id="upcoming"></ul></div>
+
+<h2>학술대회 <span class="sub" id="count"></span></h2>
+<div class="bar" id="filters"></div>
+<div id="list"></div>
+
+<footer>
+  <p><b>일정 상태</b> — 확정: 공식 사이트에서 직접 확인했거나 크롤링 값과 일치한 날짜 · 검색 확인: 검색 결과에 나온 공식 페이지 발췌로만 확인한 날짜 · 미확인: 크롤러가 자동 추출했고 사람이 아직 확인하지 않은 날짜 · 확인 필요: 확인값과 크롤링 값이 달라 더 이른 날짜를 표시 · 예상: 공식 발표 전이라 지난 회차 일정에 개최 주기를 더해 추정한 날짜.</p>
+  <p><b>신뢰성 등급</b>은 Think.Check.Attend 점검 항목을 바탕으로 한 자체 기준표(주최 단체 35 · 개최 이력 20 · 초록 동료심사 20 · 초록집 출판 15 · 공식 출처 10)이며, 확인된 항목 안에서만 환산합니다. 약탈적 학회가 아닐 가능성을 보는 지표이지 학문적 위상의 순위가 아닙니다. 약탈적 주최사 목록에 걸리면 점수와 무관하게 '위험'으로 표시합니다.</p>
+  <p>마감 시각은 대개 현지 시간 기준입니다. 한국이 대부분의 개최지보다 시간이 빠르므로 표시된 날짜에 맞추면 안전하지만, 제출 전에 공식 사이트의 시각과 시간대를 확인하세요.</p>
+</footer>
+</main>
+<script>
+const DATA = /*__DATA__*/null;
+const FIELD = {nursing:"간호학", pediatrics:"소아의학", digital:"디지털 헬스"};
+const ST = {confirmed:["확정","ok"], provisional:["검색 확인","warn"], auto:["미확인","warn"], conflict:["확인 필요","bad"], estimated:["예상","est"], unknown:["미발표",""]};
+const today = new Date(new Date().toDateString());
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const days = s => Math.round((parse(s) - today) / 864e5);
+const dday = s => { const n = days(s); return n === 0 ? "오늘" : n > 0 ? `D-${n}` : `${-n}일 지남`; };
+const fmt = s => { const d = parse(s); return `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,"0")}.${String(d.getDate()).padStart(2,"0")} (${"일월화수목금토"[d.getDay()]})`; };
+const el = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) k === "class" ? e.className = v : e.setAttribute(k, v);
+  for (const k of kids) e.append(k); return e; };
+const tag = st => { const [t, c] = ST[st]; return el("span", {class: "tag " + c}, t); };
+const link = (href, text) => el("a", {href, target: "_blank", rel: "noopener"}, text);
+
+const icsUrl = new URL("calendar.ics", location.href).href;
+document.getElementById("icsurl").textContent = icsUrl;
+if (location.protocol.startsWith("http")) document.getElementById("webcal").href = icsUrl.replace(/^https?:/, "webcal:");
+document.getElementById("stamp").textContent =
+  `마지막 크롤링 ${DATA.updated ? DATA.updated.slice(0,10) : "아직 없음"} · 페이지 생성 ${DATA.built} · 매주 월요일 자동 갱신`;
+
+// 다가오는 알람
+const up = [];
+for (const c of DATA.conferences) for (const a of c.alerts) {
+  const n = days(a.date); if (n >= 0 && n <= 60) up.push({...a, c}); }
+up.sort((a, b) => a.date.localeCompare(b.date));
+const ul = document.getElementById("upcoming");
+if (!up.length) ul.append(el("li", {}, "앞으로 60일 안에 예정된 알람이 없습니다."));
+for (const a of up) {
+  const li = el("li", {}, el("span", {class: "when"}, fmt(a.date), el("span", {class: "dd"}, dday(a.date))),
+    el("span", {}, el("b", {}, a.c.acronym || a.c.name), ` ${a.label}` + (a.next_cycle ? " (다음 회차)" : "")), tag(a.status));
+  ul.append(li);
+}
+
+function dateCell(label, info, extra) {
+  const cell = el("div", {class: "cell"}, el("b", {}, label));
+  if (info && info.value) {
+    cell.append(el("span", {}, fmt(info.value)), tag(info.status));
+    if (days(info.value) >= 0) cell.append(el("span", {class: "dd"}, dday(info.value)));
+  } else cell.append(el("span", {class: "sub"}, extra || "미발표"));
+  return cell;
+}
+
+function card(c) {
+  const d = c.dates, cr = c.credibility;
+  const place = [c.city, c.country].filter(Boolean).join(", ") || "개최지 미발표";
+  const when = d.start_date.value ? `${fmt(d.start_date.value)} ~ ${d.end_date.value ? fmt(d.end_date.value) : ""}` : "개최일 미발표";
+  const sum = el("summary", {},
+    el("div", {}, el("div", {class: "name"}, c.acronym || c.name, el("small", {}, c.acronym ? c.name : "")),
+      el("div", {class: "meta"}, `${when} · ${place}` + (c.format ? ` · ${c.format}` : "") + " · " + c.fields.map(f => FIELD[f]).join("/"))),
+    el("span", {class: "grade " + cr.grade, title: "신뢰성 등급"}, `신뢰성 ${cr.grade} · ${cr.label}`));
+  const grid = el("div", {class: "grid"});
+  if (c.call_closed) {
+    grid.append(dateCell("이번 회차 초록 마감 (종료)", d.abstract_deadline));
+    if (c.next_call) {
+      grid.append(dateCell("다음 회차 접수 시작", c.next_call.abstract_open, "추정 불가"));
+      grid.append(dateCell("다음 회차 마감", c.next_call.abstract_deadline));
+    } else grid.append(el("div", {class: "cell"}, el("b", {}, "다음 회차"), el("span", {class: "sub"}, "개최 주기가 불규칙해 추정하지 않음")));
+  } else {
+    grid.append(dateCell("초록 접수 시작", d.abstract_open));
+    grid.append(dateCell("초록 마감", d.abstract_deadline));
+  }
+  sum.append(grid);
+
+  const body = el("div", {class: "body"});
+  for (const f of ["abstract_open", "abstract_deadline", "start_date"]) {
+    const x = d[f];
+    if (x.status === "conflict") body.append(el("div", {class: "note alert"},
+      `확인 필요 — 확인값 ${x.curated}, 크롤링 값 ${x.crawled}. 더 이른 날짜로 표시 중입니다. 근거: “${x.snippet || ""}”`));
+    if (x.status === "auto") body.append(el("div", {class: "note"}, `자동 추출(${x.method}) — “${x.snippet || ""}” `, x.url ? link(x.url, "출처") : ""));
+  }
+  if (c.needs_review) body.append(el("div", {class: "note"}, "이 학회의 날짜는 검색 결과에 나온 공식 페이지 발췌로 확인했습니다. 제출 전에 공식 사이트에서 다시 확인하세요."));
+  if (c.rolled_over) body.append(el("div", {class: "note"}, "목록에 적힌 회차가 끝났습니다. 다음 회차 정보를 기다리는 중입니다."));
+  if (c.notes) body.append(el("div", {class: "note"}, c.notes));
+  const links = el("p", {});
+  if (c.abstract_url) links.append(link(c.abstract_url, "초록 안내 페이지"), " · ");
+  if (c.homepage) links.append(link(c.homepage, "학회 홈페이지"));
+  body.append(links, el("div", {class: "sub"}, `주최: ${c.organizer || "-"}` + (c.edition ? ` · ${c.edition}` : "")));
+  const tb = el("table", {}, el("tr", {}, el("th", {}, `신뢰성 근거 (${cr.score}점, ${cr.known}/${cr.total}개 항목 확인)`), el("th", {}, "점수"), el("th", {}, "근거")));
+  for (const i of cr.items) tb.append(el("tr", {}, el("td", {}, i.name),
+    el("td", {}, i.known ? `${i.points}/${i.max}` : "미확인"), el("td", {}, i.evidence)));
+  body.append(tb);
+  if (c.sources.length) { const p = el("p", {class: "sub"}, "일정 출처: ");
+    c.sources.forEach((s, i) => p.append(link(s, `[${i+1}]`), " ")); body.append(p); }
+  if (c.crawl.errors.length) body.append(el("div", {class: "note"}, "크롤링 문제: " + c.crawl.errors.join(" / ")));
+  body.append(el("div", {class: "sub"}, `사람 확인 ${c.verified_on || "-"} · 마지막 크롤링 ${c.crawl.checked_at ? c.crawl.checked_at.slice(0,10) : "아직 없음"}`));
+  return el("details", {class: "conf"}, sum, body);
+}
+
+const state = {field: "all", open: false, q: ""};
+function isOpen(c) { const d = c.dates; return !c.call_closed && d.abstract_deadline.value && days(d.abstract_deadline.value) >= 0 &&
+  (!d.abstract_open.value || days(d.abstract_open.value) <= 0) && d.abstract_deadline.status !== "estimated"; }
+function render() {
+  const list = document.getElementById("list"); list.textContent = "";
+  const q = state.q.toLowerCase();
+  const rows = DATA.conferences.filter(c => (state.field === "all" || c.fields.includes(state.field)) &&
+    (!state.open || isOpen(c)) && (!q || [c.name, c.acronym, c.city, c.country, c.organizer].join(" ").toLowerCase().includes(q)));
+  document.getElementById("count").textContent = `${rows.length}개`;
+  rows.forEach(c => list.append(card(c)));
+  if (!rows.length) list.append(el("p", {class: "sub"}, "조건에 맞는 학술대회가 없습니다."));
+}
+const fb = document.getElementById("filters");
+for (const [k, v] of [["all", "전체"], ...Object.entries(FIELD)]) {
+  const b = el("button", {class: "chip", "aria-pressed": k === "all"}, v);
+  b.onclick = () => { state.field = k; fb.querySelectorAll("[data-f]").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); };
+  b.dataset.f = k; fb.append(b);
+}
+const ob = el("button", {class: "chip", "aria-pressed": "false"}, "지금 접수 중만");
+ob.onclick = () => { state.open = !state.open; ob.setAttribute("aria-pressed", state.open); render(); };
+const si = el("input", {type: "search", placeholder: "학회명·도시 검색", "aria-label": "검색"});
+si.oninput = () => { state.q = si.value; render(); };
+fb.append(ob, si);
+render();
+</script>
+</body>
+</html>

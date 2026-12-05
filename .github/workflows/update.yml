@@ -1,0 +1,77 @@
+name: 학회 일정 갱신
+
+on:
+  schedule:
+    - cron: "17 21 * * 0"   # 매주 월요일 06:17 KST: 크롤링 + 페이지·캘린더 재생성
+  workflow_dispatch:
+    inputs:
+      crawl:
+        description: "크롤링도 함께 실행"
+        type: boolean
+        default: true
+  push:
+    paths: ["conferences.yaml", "tracker/**", ".github/workflows/update.yml"]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 선택. 없으면 규칙 기반 추출만 사용
+      TRACKER_MODEL: ${{ vars.TRACKER_MODEL || 'claude-opus-5-5' }}
+      SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest -q
+
+      - name: 크롤링
+        if: github.event_name != 'push' && (github.event_name != 'workflow_dispatch' || inputs.crawl)
+        run: python -m tracker crawl
+
+      - name: 페이지·캘린더 생성
+        run: python -m tracker build
+
+      - name: 크롤링 결과 저장
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json
+          git diff --cached --quiet || git commit -m "크롤링 결과 갱신 $(date -u +%F)"
+          git push
+
+      - name: 일정 변경 알림(이슈)
+        if: github.event_name != 'push' && hashFiles('data/last_changes.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "학회 일정 변경 감지 $(date -u +%F)" --body-file data/last_changes.md
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: update
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
