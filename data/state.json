@@ -1,7 +1,7 @@
 {
  "conferences": {
   "icn-congress": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://icncongress.org/",
@@ -12,10 +12,12 @@
    ],
    "found": {},
    "history": [],
+   "ai_found": {},
+   "ai_hash": null,
    "last_ok": null
   },
   "sigma-inrc": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
@@ -43,10 +45,12 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "sigma-convention": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.sigmanursing.org/events/biennial-convention",
@@ -69,10 +73,12 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "eafons": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://ns.mahidol.ac.th/eafons2027/abstract.html",
@@ -94,10 +100,12 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "ifnc": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
@@ -125,10 +133,12 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "rcn-inrc": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927",
@@ -141,12 +151,40 @@
      "chars": 5324
     }
    ],
-   "found": {},
+   "found": {
+    "start_date": {
+     "value": "2027-09-07",
+     "snippet": "07 Sep 2027 - 09 Sep 2027",
+     "url": "https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-09-09",
+     "snippet": "07 Sep 2027 - 09 Sep 2027",
+     "url": "https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927",
+     "method": "AI"
+    }
+   },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-09-07",
+     "snippet": "07 Sep 2027 - 09 Sep 2027",
+     "url": "https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-09-09",
+     "snippet": "07 Sep 2027 - 09 Sep 2027",
+     "url": "https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "e74b849c220dcbad",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "icn-npapn": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://icnnpapnnetwork.wildapricot.org/page-1075375",
@@ -161,10 +199,12 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "coinn": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.coinnurses.org/",
@@ -174,10 +214,12 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": "9dfe7558b14b4e66",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "nann": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://nann.org/education/submit-abstract/",
@@ -218,10 +260,12 @@
      "new": "2027-10-05"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "spn": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.pedsnurses.org/abstract-submission",
@@ -249,10 +293,12 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "pnae-congress": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://pnae.eu/pnae-congresses/",
@@ -267,16 +313,16 @@
    ],
    "found": {
     "start_date": {
-     "value": "2027-04-28",
-     "snippet": "edures Paediatric Nursing Associations of Europe PNAE – Meeting notes, presentations and documents News Novembre 25, 2026 9th ESNO Congress 28-30 April 2027, Malta Novembre 18, 2026 SAVE the DATE: 8th PNAE CONGRESS in London o",
-     "url": "https://pnae.eu/",
-     "method": "규칙"
+     "value": "2028-06-20",
+     "snippet": "SAVE the DATE: 8th PNAE CONGRESS in London on 20-21 June 2028",
+     "url": "https://pnae.eu/pnae-congresses/",
+     "method": "AI"
     },
     "end_date": {
-     "value": "2027-04-30",
-     "snippet": "edures Paediatric Nursing Associations of Europe PNAE – Meeting notes, presentations and documents News Novembre 25, 2026 9th ESNO Congress 28-30 April 2027, Malta Novembre 18, 2026 SAVE the DATE: 8th PNAE CONGRESS in London o",
-     "url": "https://pnae.eu/",
-     "method": "규칙"
+     "value": "2028-06-21",
+     "snippet": "SAVE the DATE: 8th PNAE CONGRESS in London on 20-21 June 2028",
+     "url": "https://pnae.eu/pnae-congresses/",
+     "method": "AI"
     }
    },
    "history": [
@@ -293,10 +339,25 @@
      "new": "2027-04-30"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2028-06-20",
+     "snippet": "SAVE the DATE: 8th PNAE CONGRESS in London on 20-21 June 2028",
+     "url": "https://pnae.eu/pnae-congresses/",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2028-06-21",
+     "snippet": "SAVE the DATE: 8th PNAE CONGRESS in London on 20-21 June 2028",
+     "url": "https://pnae.eu/pnae-congresses/",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "5358ff381657b143",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "enrs": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://enrs2027conference.oa-event.com/",
@@ -311,10 +372,12 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "accypn": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.accypn.org.au/call-for-abstracts",
@@ -329,10 +392,12 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": "ac49bc8eef2bea13",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "pas-meeting": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.pas-meeting.org/2027-abstracts/",
@@ -347,10 +412,12 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "eaps-congress": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://eaps2027.kenes.com/",
@@ -373,10 +440,12 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "espnic-congress": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.mcascientificevents.eu/espnic/welcome/",
@@ -393,22 +462,37 @@
    "found": {
     "start_date": {
      "value": "2027-06-15",
-     "snippet": "and Neonatal Intensive Care SUBSCRIBE NOW TO GET 5% OFF YOUR REGISTRATION Add to Calendar Follow us Facebook-f X-twitter Instagram Linkedin 15 – 18 June 2027 8:00 am - 18:00 pm Budapest - Hungary",
+     "snippet": "15 – 18 June 2027",
      "url": "https://www.mcascientificevents.eu/espnic/welcome/",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-06-18",
-     "snippet": "and Neonatal Intensive Care SUBSCRIBE NOW TO GET 5% OFF YOUR REGISTRATION Add to Calendar Follow us Facebook-f X-twitter Instagram Linkedin 15 – 18 June 2027 8:00 am - 18:00 pm Budapest - Hungary",
+     "snippet": "15 – 18 June 2027",
      "url": "https://www.mcascientificevents.eu/espnic/welcome/",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-06-15",
+     "snippet": "15 – 18 June 2027",
+     "url": "https://www.mcascientificevents.eu/espnic/welcome/",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-06-18",
+     "snippet": "15 – 18 June 2027",
+     "url": "https://www.mcascientificevents.eu/espnic/welcome/",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "a72918785ad954db",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "ipa-congress": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://ipacongress.org/kigali/index.php",
@@ -419,15 +503,15 @@
    "found": {
     "start_date": {
      "value": "2027-09-11",
-     "snippet": "portunities Call for Pharma Company Symposia Register Congress Registration Registration Fees Workshop Registration Contact Submit Abstract 11–13 September 2027 32nd IPA CONGRESS Kigali Global Forum for Healthy Children and Adoles",
+     "snippet": "11–13 September 2027",
      "url": "https://ipacongress.org/kigali/index.php",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-09-13",
-     "snippet": "portunities Call for Pharma Company Symposia Register Congress Registration Registration Fees Workshop Registration Contact Submit Abstract 11–13 September 2027 32nd IPA CONGRESS Kigali Global Forum for Healthy Children and Adoles",
+     "snippet": "11–13 September 2027",
      "url": "https://ipacongress.org/kigali/index.php",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [
@@ -444,10 +528,25 @@
      "new": "2027-09-13"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-09-11",
+     "snippet": "11–13 September 2027",
+     "url": "https://ipacongress.org/kigali/index.php",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-09-13",
+     "snippet": "11–13 September 2027",
+     "url": "https://ipacongress.org/kigali/index.php",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "3cc8e24ee5519479",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "aap-nce": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://aapexperience.org/abstracts/",
@@ -463,28 +562,49 @@
    "found": {
     "start_date": {
      "value": "2027-10-15",
-     "snippet": "& Exhibition, submitters are agreeing to participate as accepted. The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027. The Call for Abstracts will open February 2027. Submissions are due",
+     "snippet": "The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027.",
      "url": "https://aapexperience.org/abstracts/",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-10-19",
-     "snippet": "& Exhibition, submitters are agreeing to participate as accepted. The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027. The Call for Abstracts will open February 2027. Submissions are due",
+     "snippet": "The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027.",
      "url": "https://aapexperience.org/abstracts/",
-     "method": "규칙"
+     "method": "AI"
     },
     "abstract_deadline": {
      "value": "2027-04-09",
-     "snippet": ". The Call for Abstracts will open February 2027. Submissions are due April 9, 2027. Additional details coming soon. 2026 Presentation Guidelines: Accept",
+     "snippet": "Submissions are due April 9, 2027.",
      "url": "https://aapexperience.org/abstracts/",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-10-15",
+     "snippet": "The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027.",
+     "url": "https://aapexperience.org/abstracts/",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-10-19",
+     "snippet": "The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027.",
+     "url": "https://aapexperience.org/abstracts/",
+     "method": "AI"
+    },
+    "abstract_deadline": {
+     "value": "2027-04-09",
+     "snippet": "Submissions are due April 9, 2027.",
+     "url": "https://aapexperience.org/abstracts/",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "7de29a53abf65a1d",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "wfpiccs-congress": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://wfpiccs.org/wfpiccs-congresses/",
@@ -499,10 +619,12 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": "556d015cb99ba87b",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "jens-congress": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
@@ -519,28 +641,55 @@
    "found": {
     "start_date": {
      "value": "2027-09-21",
-     "snippet": "Call for Abstracts - 7th jENS Congress, 21-25 September 2027 Welcome Venue Congress Committee Programme Registration Abstract Subm",
+     "snippet": "21-25 September 2027",
      "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-09-25",
-     "snippet": "Call for Abstracts - 7th jENS Congress, 21-25 September 2027 Welcome Venue Congress Committee Programme Registration Abstract Subm",
+     "snippet": "21-25 September 2027",
      "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
-     "method": "규칙"
+     "method": "AI"
     },
     "abstract_deadline": {
      "value": "2027-03-31",
-     "snippet": "Abstract submission Closing: 31 March 2027 Submit your abstract The Scientific Committee invites clinicians and",
+     "snippet": "31 March 2027",
      "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-09-21",
+     "snippet": "21-25 September 2027",
+     "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-09-25",
+     "snippet": "21-25 September 2027",
+     "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
+     "method": "AI"
+    },
+    "abstract_open": {
+     "value": "2026-07-21",
+     "snippet": "21 July 2026",
+     "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
+     "method": "AI"
+    },
+    "abstract_deadline": {
+     "value": "2027-03-31",
+     "snippet": "31 March 2027",
+     "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "40e90e14c8581a84",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "rcpch-conference": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.rcpch.ac.uk/news-events/rcpch-conference/abstract-guidelines",
@@ -568,10 +717,12 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "hot-topics-neonatology": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://hottopicsinneonatology.nemours.org/posters-abstracts.html",
@@ -587,15 +738,15 @@
    "found": {
     "start_date": {
      "value": "2026-12-07",
-     "snippet": ". Join us as we continue our decades-long mission of advancing neonatal care through leading research, innovation, and collaboration. When: December 7–9, 2026 Where: Gaylord National, National Harbor, Maryland Hybrid Format for",
-     "url": "https://hottopicsinneonatology.nemours.org/",
-     "method": "규칙"
+     "snippet": "December 7–9, 2026",
+     "url": "https://hottopicsinneonatology.nemours.org/posters-abstracts.html",
+     "method": "AI"
     },
     "end_date": {
      "value": "2026-12-09",
-     "snippet": ". Join us as we continue our decades-long mission of advancing neonatal care through leading research, innovation, and collaboration. When: December 7–9, 2026 Where: Gaylord National, National Harbor, Maryland Hybrid Format for",
-     "url": "https://hottopicsinneonatology.nemours.org/",
-     "method": "규칙"
+     "snippet": "December 7–9, 2026",
+     "url": "https://hottopicsinneonatology.nemours.org/posters-abstracts.html",
+     "method": "AI"
     }
    },
    "history": [
@@ -612,10 +763,37 @@
      "new": "2026-12-09"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2026-12-07",
+     "snippet": "December 7–9, 2026",
+     "url": "https://hottopicsinneonatology.nemours.org/posters-abstracts.html",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2026-12-09",
+     "snippet": "December 7–9, 2026",
+     "url": "https://hottopicsinneonatology.nemours.org/posters-abstracts.html",
+     "method": "AI"
+    },
+    "abstract_open": {
+     "value": "2026-04-03",
+     "snippet": "The abstract application will open on April 3.",
+     "url": "https://hottopicsinneonatology.nemours.org/posters-abstracts.html",
+     "method": "AI"
+    },
+    "abstract_deadline": {
+     "value": "2026-10-02",
+     "snippet": "The abstract deadline is October 2, 2026.",
+     "url": "https://hottopicsinneonatology.nemours.org/posters-abstracts.html",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "7430fc99c25a2340",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "eap-congress": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://eap-congress.org/abstracts/",
@@ -631,22 +809,37 @@
    "found": {
     "start_date": {
      "value": "2027-05-20",
-     "snippet": "edition Be part of The 10th EAP Congress & Mastercourse 2027, a landmark gathering for the European paediatric community, taking place from 20 to 23 May 2027 at Barceló Sants, Barcelona, Spain. Learn more Practical science for",
+     "snippet": "taking place from 20 to 23 May 2027 at Barceló Sants, Barcelona, Spain",
      "url": "https://eap-congress.org/",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-05-23",
-     "snippet": "edition Be part of The 10th EAP Congress & Mastercourse 2027, a landmark gathering for the European paediatric community, taking place from 20 to 23 May 2027 at Barceló Sants, Barcelona, Spain. Learn more Practical science for",
+     "snippet": "taking place from 20 to 23 May 2027 at Barceló Sants, Barcelona, Spain",
      "url": "https://eap-congress.org/",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-05-20",
+     "snippet": "taking place from 20 to 23 May 2027 at Barceló Sants, Barcelona, Spain",
+     "url": "https://eap-congress.org/",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-05-23",
+     "snippet": "taking place from 20 to 23 May 2027 at Barceló Sants, Barcelona, Spain",
+     "url": "https://eap-congress.org/",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "f8d696acce08454f",
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "aspr-congress": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.congre.co.jp/aspr2027/",
@@ -656,10 +849,12 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "apcp": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://a-p-p-a.org/",
@@ -695,10 +890,12 @@
      "new": "2027-03-18"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "amia-annual": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/annual-symposium",
@@ -708,10 +905,12 @@
    ],
    "found": {},
    "history": [],
+   "ai_found": {},
+   "ai_hash": null,
    "last_ok": null
   },
   "amia-amplify": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/2027-amplify-informatics-conference/summit-proposals",
@@ -726,10 +925,12 @@
    ],
    "found": {},
    "history": [],
+   "ai_found": {},
+   "ai_hash": null,
    "last_ok": null
   },
   "medinfo": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.medinfo-2027.org/abstracts.php",
@@ -770,10 +971,12 @@
      "new": "2027-04-30"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "mie": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://mie2027.efmi.org/call-for-papers",
@@ -808,10 +1011,12 @@
      "new": "2027-01-26"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "ni": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/nursing-informatics-2028",
@@ -821,10 +1026,12 @@
    ],
    "found": {},
    "history": [],
+   "ai_found": {},
+   "ai_hash": null,
    "last_ok": null
   },
   "ieee-ichi": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://ichi2027.github.io/ICHI2027/",
@@ -854,10 +1061,12 @@
      "new": "2027-01-25"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "ieee-icdh": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://services.conferences.computer.org/2026/icdh/icdh-call-for-papers/",
@@ -872,10 +1081,12 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "isrii": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://isrii.org/event/isriis-15th-scientific-meeting/",
@@ -910,10 +1121,12 @@
      "new": "2027-09-21"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "chil": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://chil.ahli.cc/submit/call-for-papers/",
@@ -954,10 +1167,12 @@
      "new": "2027-01-15"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "sbm": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
@@ -998,10 +1213,12 @@
      "new": "2026-11-20"
     }
    ],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   },
   "ania": {
-   "checked_at": "2026-12-05T05:47:13+00:00",
+   "checked_at": "2026-12-05T06:34:36+00:00",
    "pages": [
     {
      "url": "https://www.ania.org/events/2027-ania-annual-conference",
@@ -1011,8 +1228,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:47:13+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-05T06:34:36+00:00"
   }
  },
- "updated": "2026-12-05T05:47:13+00:00"
+ "updated": "2026-12-05T06:34:36+00:00"
 }
