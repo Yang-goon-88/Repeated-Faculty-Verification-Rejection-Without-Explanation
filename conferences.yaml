@@ -4,7 +4,7 @@
 # - needs_review: true  → 검색 발췌로만 확인한 항목. 공식 사이트에서 직접 확인했으면 false 로 바꾼다.
 # - prev_abstract_* → 지난 회차 접수 일정. 다음 회차 일정이 발표되기 전 '예상' 알람을 만드는 데 쓴다.
 # - frequency: annual / biennial / null(불규칙 → 추정하지 않음)
-# - credibility.organizer_type: international_federation / professional_society / university / commercial / unknown
+# - credibility.organizer_type: international_federation / professional_society / university / academic_publisher / commercial / unknown
 #
 - id: icn-congress
   name: ICN Congress
@@ -436,6 +436,39 @@
   sources:
   - https://www.accypn.org.au/call-for-abstracts
   notes: 2027 대회 미발표. 개최 주기는 확인하지 못해 연 1회로 가정함.
+  verified_on: '2026-12-05'
+  needs_review: true
+- id: netnep
+  name: International Nurse Education Conference
+  acronym: NETNEP
+  fields:
+  - nursing
+  organizer: Elsevier (학술지 Nurse Education Today · Nurse Education in Practice 연계)
+  homepage: https://www.elsevier.com/events/conferences/all/international-nurse-education-conference
+  abstract_url: https://www.elsevier.com/events/conferences/all/international-nurse-education-conference
+  edition: 11회, 2028
+  start_date: null
+  end_date: null
+  city: null
+  country: null
+  format: null
+  abstract_open: null
+  abstract_deadline: null
+  prev_abstract_open: null
+  prev_abstract_deadline: '2026-05-22'
+  frequency: biennial
+  credibility:
+    organizer_type: academic_publisher
+    first_held_year: null
+    edition_count: 11
+    abstracts_peer_reviewed: null
+    peer_review_note: null
+    abstracts_published_in: null
+    organizer_notes: 간호교육 분야 색인 학술지 두 종과 연계해 격년으로 여는 국제 간호교육 학술대회
+  sources:
+  - https://www.elsevier.com/events/conferences/all/international-nurse-education-conference
+  - https://facultyhub.elsevier.com/en/netnep-2026
+  notes: 10회 대회(2026-11-01~04, 에든버러)가 막 끝났고 2028년 11회 대회의 날짜·장소는 미발표. 지난 회차 초록 마감은 Elsevier 페이지 기준 2026-05-22(다른 페이지에는 05-15 로 나와 연장된 날짜로 보임). 간호교육 연구에 특화된 학회.
   verified_on: '2026-12-05'
   needs_review: true
 - id: pas-meeting

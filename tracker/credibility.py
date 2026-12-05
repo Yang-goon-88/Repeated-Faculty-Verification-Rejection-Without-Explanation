@@ -24,6 +24,7 @@ ORG_TYPES = {
     "international_federation": ("국제 연맹·국제기구 산하", 35),
     "professional_society": ("전문 학술단체·전문직 협회", 35),
     "university": ("대학·연구기관", 25),
+    "academic_publisher": ("학술 출판사(색인 학술지 연계)", 25),
     "commercial": ("영리 기획사", 5),
     "unknown": ("주최 단체 미확인", 0),
 }
