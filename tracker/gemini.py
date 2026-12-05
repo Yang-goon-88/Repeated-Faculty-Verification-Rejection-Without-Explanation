@@ -81,7 +81,7 @@ def extract(conf_name: str, pages: list[tuple[str, str]], today: date) -> dict:
             break
         time.sleep(20)
     if resp.status_code != 200:
-        raise RuntimeError(f"Gemini HTTP {resp.status_code}: {resp.text[:200]}")
+        raise RuntimeError(f"Gemini HTTP {resp.status_code}: {resp.text[:600]}")
     try:
         content = resp.json()["candidates"][0]["content"]["parts"][0]["text"] or ""
     except (ValueError, KeyError, IndexError):
