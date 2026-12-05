@@ -26,6 +26,7 @@ jobs:
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}         # 선택(무료). Google AI Studio 키
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      AI_MAX_CALLS: ${{ vars.AI_MAX_CALLS }}                # 한 번 실행의 AI 호출 상한(기본 15)
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 선택(유료). 등록하면 Claude 를 대신 사용
       TRACKER_MODEL: ${{ vars.TRACKER_MODEL || 'claude-opus-5-5' }}
       SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/

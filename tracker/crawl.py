@@ -1,7 +1,9 @@
 """학회 공식 사이트를 방문해 일정을 추출하고 data/state.json 에 기록한다."""
 from __future__ import annotations
 
+import hashlib
 import json
+import os
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -92,7 +94,49 @@ def plausible(field: str, value: str, conf: dict, today: date) -> bool:
     return True
 
 
-def crawl_one(conf: dict, session: requests.Session, today: date, ai) -> dict:
+class AiBudget:
+    """AI 호출을 아끼는 장치.
+
+    - 페이지의 날짜·초록 관련 문장이 지난번과 같으면 호출하지 않고 지난 결과를 다시 쓴다.
+    - 한 번 실행에 AI_MAX_CALLS 회까지만 호출한다(기본 15). 못 한 학회는 다음 실행으로 넘어간다.
+    - 한도 초과(429) 응답을 받으면 그 실행에서는 더 호출하지 않는다.
+    """
+
+    def __init__(self, provider):
+        self.provider = provider
+        self.left = int(os.environ.get("AI_MAX_CALLS") or 15)
+        self.called = self.reused = self.skipped = 0
+
+    @staticmethod
+    def fingerprint(texts: list[tuple[str, str]], today: date) -> str:
+        # 달이 바뀌면 한 번은 다시 묻는다('다음 회차'의 기준이 오늘 날짜이므로)
+        body = f"{today:%Y-%m}|" + "|".join(gemini.excerpt(t, 10**9) for _, t in texts)
+        return hashlib.sha256(body.encode("utf-8")).hexdigest()[:16]
+
+    def extract(self, conf: dict, texts, today: date, prev: dict) -> tuple[dict, str | None]:
+        """(AI 추출값, 저장할 지문). 지문이 None 이면 이번에 결과를 얻지 못한 것."""
+        fp = self.fingerprint(texts, today)
+        if prev.get("ai_hash") == fp:
+            self.reused += 1
+            return prev.get("ai_found") or {}, fp
+        if not self.provider or self.left <= 0:
+            self.skipped += bool(self.provider)
+            return {}, None  # 페이지가 바뀌었는데 다시 묻지 못했으면 옛 AI 값은 쓰지 않는다
+        self.left -= 1
+        self.called += 1
+        try:
+            res = self.provider.extract(conf["name"], texts, today)
+        except Exception as e:  # API 장애가 전체 크롤링을 막지 않게 한다
+            print(f"    [ai] 실패: {type(e).__name__}: {e}")
+            if "429" in str(e) or "RateLimit" in type(e).__name__:
+                print("    [ai] 호출 한도 초과 → 이번 실행에서는 AI 호출을 멈춥니다")
+                self.left = 0
+            return {}, None  # 페이지가 바뀌었는데 다시 묻지 못했으면 옛 AI 값은 쓰지 않는다
+        res = {f: {**v, "url": texts[0][0], "method": "AI"} for f, v in res.items()}
+        return res, fp
+
+
+def crawl_one(conf: dict, session: requests.Session, today: date, ai: AiBudget, prev: dict) -> dict:
     urls: list[str] = []
     for u in [conf.get("abstract_url"), conf.get("homepage"), *(conf.get("crawl_urls") or [])]:
         if u and u not in urls:
@@ -113,18 +157,16 @@ def crawl_one(conf: dict, session: requests.Session, today: date, ai) -> dict:
                         found[f] = {**res[f], "url": url, "method": "규칙"}
         pages.append(info)
         time.sleep(1.5)
-    if ai and texts:
-        try:
-            res = ai.extract(conf["name"], texts, today)
-            for f, v in res.items():
-                if f in DATE_FIELDS and not plausible(f, v["value"], conf, today):
-                    continue
-                found[f] = {**v, "url": texts[0][0], "method": "AI"}
-        except Exception as e:  # API 장애가 전체 크롤링을 막지 않게 한다
-            print(f"    [ai] 실패: {type(e).__name__}: {e}")
+    ai_found, ai_hash = {}, prev.get("ai_hash")
+    if texts:
+        ai_found, ai_hash = ai.extract(conf, texts, today, prev)
+        for f, v in ai_found.items():
+            if f in DATE_FIELDS and not plausible(f, v["value"], conf, today):
+                continue
+            found[f] = v
     if "start_date" in found and "end_date" not in found:
         found.pop("start_date")
-    return {"pages": pages, "found": found}
+    return {"pages": pages, "found": found, "ai_found": ai_found, "ai_hash": ai_hash}
 
 
 def run(only: str | None = None, today: date | None = None) -> None:
@@ -132,9 +174,18 @@ def run(only: str | None = None, today: date | None = None) -> None:
     confs = load_conferences()
     state = load_state()
     # 유료 Claude 키가 있으면 그것을, 없으면 무료 Gemini 키를, 둘 다 없으면 규칙만 쓴다
-    ai = llm if llm.available() else gemini if gemini.available() else None
+    provider = llm if llm.available() else gemini if gemini.available() else None
+    ai = AiBudget(provider)
     how = {llm: f"Claude({llm.MODEL}) + 규칙", gemini: f"Gemini 무료({gemini.MODEL}) + 규칙"}
-    print(f"크롤링 시작: {len(confs)}개 학회, 추출 방식 = {how.get(ai, '규칙')}")
+    print(f"크롤링 시작: {len(confs)}개 학회, 추출 방식 = {how.get(provider, '규칙')}"
+          + (f", AI 호출 상한 {ai.left}회" if provider else ""))
+
+    # AI 호출 상한에 걸릴 때를 대비해, 초록 마감이 아직 안 지났거나 모르는 학회부터 처리한다
+    def urgent(c):
+        d = c.get("abstract_deadline")
+        d = d if isinstance(d, date) else date.fromisoformat(str(d)) if d else None
+        return 0 if (d is None or d >= today) else 1
+    confs = sorted(confs, key=urgent)
     session = requests.Session()
     session.headers["User-Agent"] = UA
     changes: list[str] = []
@@ -145,10 +196,11 @@ def run(only: str | None = None, today: date | None = None) -> None:
             continue
         print(f"- {cid}")
         prev = state["conferences"].get(cid, {})
-        res = crawl_one(conf, session, today, ai)
+        res = crawl_one(conf, session, today, ai, prev)
         ok = any("error" not in p for p in res["pages"])
         entry = {"checked_at": now, "pages": res["pages"],
-                 "found": res["found"], "history": prev.get("history", [])}
+                 "found": res["found"], "history": prev.get("history", []),
+                 "ai_found": res["ai_found"], "ai_hash": res["ai_hash"]}
         if not ok:
             # 접속 실패 시에는 지난번 추출값을 지우지 않는다
             entry["found"] = prev.get("found", {})
@@ -182,4 +234,6 @@ def run(only: str | None = None, today: date | None = None) -> None:
             "울립니다.\n\n" + "\n".join(changes) + "\n", encoding="utf-8")
     elif CHANGES_FILE.exists():
         CHANGES_FILE.unlink()
+    if provider:
+        print(f"AI 호출 {ai.called}회 (변경 없어 재사용 {ai.reused}곳, 상한으로 다음 주로 미룸 {ai.skipped}곳)")
     print(f"완료. 새로 감지된 변경 {len(changes)}건")

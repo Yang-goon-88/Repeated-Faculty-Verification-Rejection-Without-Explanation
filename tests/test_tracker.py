@@ -156,3 +156,30 @@ def test_free_ai_excerpt_keeps_date_lines_within_budget():
     text = "\n".join(["menu"] * 50 + ["Abstract submission deadline", "15 January 2027"] + ["footer"] * 50)
     out = gemini.excerpt(text, 500)
     assert "15 January 2027" in out and "Abstract submission deadline" in out and len(out) <= 500
+
+
+def test_ai_budget_reuses_unchanged_pages_and_respects_cap(monkeypatch):
+    from tracker import crawl
+
+    class Fake:
+        calls = 0
+
+        def extract(self, name, texts, today):
+            Fake.calls += 1
+            return {"abstract_deadline": {"value": "2027-03-01", "snippet": "q"}}
+
+    monkeypatch.setenv("AI_MAX_CALLS", "1")
+    texts = [("https://x.org", "Abstract deadline\n1 March 2027")]
+    ai = crawl.AiBudget(Fake())
+    found, fp = ai.extract({"name": "X"}, texts, TODAY, {})
+    assert Fake.calls == 1 and found["abstract_deadline"]["method"] == "AI" and fp
+    # 같은 내용이면 다시 부르지 않고 지난 결과를 쓴다
+    ai2 = crawl.AiBudget(Fake())
+    again, fp2 = ai2.extract({"name": "X"}, texts, TODAY, {"ai_hash": fp, "ai_found": found})
+    assert Fake.calls == 1 and again == found and fp2 == fp and ai2.reused == 1
+    # 내용이 바뀌면 부르되, 상한을 넘으면 부르지 않는다
+    changed = [("https://x.org", "Abstract deadline\n15 March 2027")]
+    ai2.extract({"name": "X"}, changed, TODAY, {"ai_hash": fp, "ai_found": found})
+    assert Fake.calls == 2
+    _, fp3 = ai2.extract({"name": "Y"}, [("u", "Deadline 2 April 2027")], TODAY, {})
+    assert Fake.calls == 2 and fp3 is None and ai2.skipped == 1
