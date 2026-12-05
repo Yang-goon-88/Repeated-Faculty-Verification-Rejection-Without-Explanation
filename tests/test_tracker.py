@@ -135,6 +135,7 @@ def test_ics_is_valid_and_stable():
     unfolded = out.replace("\r\n ", "")
     assert "정식 명칭: X World Congress\\n주 타겟: 연구자\\n성격: 연구 전반\\n" in unfolded
     assert "UID:x-2027-due-0@conference-schedule-tracker" in unfolded
+    assert "SUMMARY:X [초록 마감일]\r\n" in unfolded and "SUMMARY:X [학회 개최] · Rome\\, Italy" in unfolded
     assert "DTSTART;VALUE=DATE:20270531" in unfolded
     assert "DTSTART;VALUE=DATE:20270901\r\nDTEND;VALUE=DATE:20270904" in unfolded
 

@@ -72,8 +72,10 @@ def build(resolved: list[dict], today: date | None = None, site_url: str = "") -
         for a in r["alerts"]:
             if not (cutoff <= a["date"] <= horizon):
                 continue
-            mark = {"estimated": "(예상) ", "conflict": "(확인 필요) ", "auto": "(미확인) "}.get(a["status"], "")
-            summary = f"{mark}[{a['label']}] {short}" + (" 다음 회차" if a["next_cycle"] else "")
+            # 제목은 '학회명 [일정]' 순서. 확정이 아닌 날짜와 다음 회차는 뒤에 괄호로 덧붙인다.
+            tags = [t for t in ({"estimated": "예상", "conflict": "확인 필요", "auto": "미확인"}.get(a["status"]),
+                                "다음 회차" if a["next_cycle"] else None) if t]
+            summary = f"{short} [{a['label']}]" + (f" ({'·'.join(tags)})" if tags else "")
             desc = (f"{a['label']} — 기준일 {a['target']:%Y-%m-%d} "
                     f"({STATUS_KO[a['status']]})\n{tail}")
             if a["status"] == "estimated":
@@ -86,7 +88,7 @@ def build(resolved: list[dict], today: date | None = None, site_url: str = "") -
         if s and (e or s) >= cutoff and s <= horizon:
             place = ", ".join(x for x in (r["city"], r["country"]) if x)
             lines += _event(f"{r['id']}-{year}-conf@conference-schedule-tracker", s, e,
-                            f"[학회] {short}" + (f" · {place}" if place else ""),
+                            f"{short} [학회 개최]" + (f" · {place}" if place else ""),
                             tail, r["homepage"], stamp, False)
     lines.append("END:VCALENDAR")
     return "\r\n".join(_fold(l) for l in lines) + "\r\n"
