@@ -126,7 +126,8 @@ function card(c) {
   const place = [c.city, c.country].filter(Boolean).join(", ") || "개최지 미발표";
   const when = d.start_date.value ? `${fmt(d.start_date.value)} ~ ${d.end_date.value ? fmt(d.end_date.value) : ""}` : "개최일 미발표";
   const sum = el("summary", {},
-    el("div", {}, el("div", {class: "name"}, c.acronym || c.name, el("small", {}, c.acronym ? c.name : "")),
+    el("div", {}, el("div", {class: "name"}, c.acronym || c.name, el("small", {}, c.acronym ? c.full_name : "")),
+      (c.target || c.focus) ? el("div", {class: "meta"}, [c.target && `대상: ${c.target}`, c.focus && `성격: ${c.focus}`].filter(Boolean).join(" · ")) : "",
       el("div", {class: "meta"}, `${when} · ${place}` + (c.format ? ` · ${c.format}` : "") + " · " + c.fields.map(f => FIELD[f]).join("/"))),
     el("span", {class: "grade " + cr.grade, title: "신뢰성 등급"}, `신뢰성 ${cr.grade} · ${cr.label}`));
   const grid = el("div", {class: "grid"});
@@ -184,7 +185,7 @@ function render() {
   const list = document.getElementById("list"); list.textContent = "";
   const q = state.q.toLowerCase();
   const rows = DATA.conferences.filter(c => (state.all || inWindow(c)) && (state.field === "all" || c.fields.includes(state.field)) &&
-    (!state.open || isOpen(c)) && (!q || [c.name, c.acronym, c.city, c.country, c.organizer].join(" ").toLowerCase().includes(q)));
+    (!state.open || isOpen(c)) && (!q || [c.name, c.full_name, c.acronym, c.city, c.country, c.organizer, c.target, c.focus].join(" ").toLowerCase().includes(q)));
   document.getElementById("count").textContent = `${rows.length}개`;
   rows.forEach(c => list.append(card(c)));
   if (!rows.length) list.append(el("p", {class: "sub"}, "조건에 맞는 학술대회가 없습니다."));

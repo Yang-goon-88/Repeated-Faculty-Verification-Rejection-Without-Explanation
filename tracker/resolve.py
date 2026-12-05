@@ -124,6 +124,8 @@ def resolve_one(conf: dict, st: dict, today: date) -> dict:
     pages = st.get("pages") or []
     out = {
         "id": conf["id"], "name": conf["name"], "acronym": conf.get("acronym"),
+        "full_name": conf.get("full_name") or conf["name"], "target": conf.get("target"),
+        "focus": conf.get("focus"),
         "fields": conf.get("fields") or [], "organizer": conf.get("organizer"),
         "homepage": conf.get("homepage"), "abstract_url": conf.get("abstract_url"),
         "edition": edition, "city": city, "country": country,

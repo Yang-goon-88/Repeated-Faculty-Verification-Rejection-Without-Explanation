@@ -126,12 +126,14 @@ def test_credibility_predatory_and_missing_info():
 def test_ics_is_valid_and_stable():
     r = [resolve.resolve_one(conf(abstract_open="2027-03-31", abstract_deadline="2027-05-31",
                                   start_date="2027-09-01", end_date="2027-09-03", city="Rome",
-                                  country="Italy", homepage="https://x.org"), {}, TODAY)]
+                                  country="Italy", homepage="https://x.org",
+                                  full_name="X World Congress", target="연구자", focus="연구 전반"), {}, TODAY)]
     out = ics.build(r, TODAY)
     assert out.startswith("BEGIN:VCALENDAR\r\n") and out.endswith("END:VCALENDAR\r\n")
     assert out.count("BEGIN:VEVENT") == 7 and out.count("BEGIN:VALARM") == 6
     assert all(len(line.encode()) <= 75 for line in out.split("\r\n"))
     unfolded = out.replace("\r\n ", "")
+    assert "정식 명칭: X World Congress\\n주 타겟: 연구자\\n성격: 연구 전반\\n" in unfolded
     assert "UID:x-2027-due-0@conference-schedule-tracker" in unfolded
     assert "DTSTART;VALUE=DATE:20270531" in unfolded
     assert "DTSTART;VALUE=DATE:20270901\r\nDTEND;VALUE=DATE:20270904" in unfolded

@@ -58,7 +58,12 @@ def build(resolved: list[dict], today: date | None = None, site_url: str = "") -
     for r in resolved:
         short = r["acronym"] or r["name"]
         cred = r["credibility"]
-        tail = (f"학회: {r['name']}\n신뢰성: {cred['grade']} ({cred['label']}, {cred['score']}점)\n"
+        about = f"정식 명칭: {r['full_name']}\n"
+        if r.get("target"):
+            about += f"주 타겟: {r['target']}\n"
+        if r.get("focus"):
+            about += f"성격: {r['focus']}\n"
+        tail = (f"{about}신뢰성: {cred['grade']} ({cred['label']}, {cred['score']}점)\n"
                 f"초록 안내: {r['abstract_url'] or r['homepage'] or '-'}")
         if site_url:
             tail += f"\n전체 목록: {site_url}"

@@ -3,12 +3,16 @@
 # - 날짜는 YYYY-MM-DD, 모르면 null. 추측한 날짜는 넣지 않는다.
 # - needs_review: true  → 검색 발췌로만 확인한 항목. 공식 사이트에서 직접 확인했으면 false 로 바꾼다.
 # - prev_abstract_* → 지난 회차 접수 일정. 다음 회차 일정이 발표되기 전 '예상' 알람을 만드는 데 쓴다.
+# - full_name / target / focus → 정식 명칭, 주 타겟, 성격. 웹페이지와 캘린더 일정 내용에 표시된다.
 # - frequency: annual / biennial / null(불규칙 → 추정하지 않음)
 # - credibility.organizer_type: international_federation / professional_society / university / academic_publisher / commercial / unknown
 #
 - id: icn-congress
   name: ICN Congress
   acronym: ICN
+  full_name: International Council of Nurses Congress
+  target: 전 세계 간호사, 간호협회·정책 관계자
+  focus: 간호 정책·실무·연구 전반. ICN 회원 협회 소속만 제출 가능
   fields:
   - nursing
   organizer: 'International Council of Nurses (2027 주관: 대만간호사협회)'
@@ -43,6 +47,9 @@
 - id: sigma-inrc
   name: Sigma International Nursing Research Congress
   acronym: Sigma INRC
+  full_name: Sigma International Nursing Research Congress
+  target: 간호 연구자, 교수, 대학원생
+  focus: 간호 연구 전반
   fields:
   - nursing
   organizer: Sigma Theta Tau International Honor Society of Nursing
@@ -76,6 +83,9 @@
 - id: sigma-convention
   name: Sigma Biennial Convention
   acronym: Sigma Convention
+  full_name: Sigma Biennial Convention
+  target: Sigma 회원, 간호 리더·교육자
+  focus: 리더십·교육·실무 사례 비중이 큼
   fields:
   - nursing
   organizer: Sigma Theta Tau International Honor Society of Nursing
@@ -109,6 +119,9 @@
 - id: eafons
   name: East Asian Forum of Nursing Scholars
   acronym: EAFONS
+  full_name: East Asian Forum of Nursing Scholars
+  target: 동아시아 간호학 박사과정생·교수
+  focus: 박사과정 연구 발표 중심
   fields:
   - nursing
   organizer: 'EAFONS (2027 주관: Mahidol University 간호대학)'
@@ -142,6 +155,9 @@
 - id: ifnc
   name: International Family Nursing Conference
   acronym: IFNC
+  full_name: International Family Nursing Conference
+  target: 가족간호 연구자·실무자
+  focus: 가족 중심 간호
   fields:
   - nursing
   - pediatrics
@@ -176,6 +192,9 @@
 - id: rcn-inrc
   name: RCN International Nursing Research Conference
   acronym: RCN INRC
+  full_name: Royal College of Nursing International Nursing Research Conference
+  target: 간호 연구자(영국 중심, 국제 참가)
+  focus: 간호 연구 전반
   fields:
   - nursing
   organizer: Royal College of Nursing (Research Forum)
@@ -208,6 +227,9 @@
 - id: spn
   name: Society of Pediatric Nurses Annual Conference
   acronym: SPN
+  full_name: Society of Pediatric Nurses Annual Conference
+  target: 미국 아동간호사(임상)
+  focus: 아동간호 실무·근거기반 실무
   fields:
   - nursing
   - pediatrics
@@ -242,6 +264,9 @@
 - id: pnae-congress
   name: PNAE Congress on Paediatric Nursing
   acronym: PNAE
+  full_name: Paediatric Nursing Associations of Europe Congress
+  target: 유럽 아동간호사·아동간호 교육자
+  focus: 아동간호 전반
   fields:
   - nursing
   - pediatrics
@@ -276,6 +301,9 @@
 - id: netnep
   name: International Nurse Education Conference
   acronym: NETNEP
+  full_name: International Nurse Education Conference (Nurse Education Today / Nurse Education in Practice)
+  target: 간호교육자, 간호교육 연구자
+  focus: 간호교육 전문
   fields:
   - nursing
   organizer: Elsevier (학술지 Nurse Education Today · Nurse Education in Practice 연계)
@@ -309,6 +337,9 @@
 - id: pas-meeting
   name: Pediatric Academic Societies Meeting
   acronym: PAS
+  full_name: Pediatric Academic Societies Meeting
+  target: 소아과 의사·연구자(학계)
+  focus: 소아 연구 최대 규모. 의사 중심
   fields:
   - pediatrics
   organizer: Pediatric Academic Societies (APS·SPR·APA·AAP 연합)
@@ -342,6 +373,9 @@
 - id: eaps-congress
   name: Congress of the European Academy of Paediatric Societies
   acronym: EAPS
+  full_name: Congress of the European Academy of Paediatric Societies
+  target: 유럽 소아과 의사·연구자, 소아 간호사
+  focus: 소아 전반, 간호 트랙 있음
   fields:
   - pediatrics
   - nursing
@@ -376,6 +410,9 @@
 - id: espnic-congress
   name: ESPNIC Congress
   acronym: ESPNIC
+  full_name: European Society of Paediatric and Neonatal Intensive Care Congress
+  target: 소아·신생아 중환자 의사와 간호사
+  focus: 중환자 전문, 간호 분과 활발
   fields:
   - pediatrics
   - nursing
@@ -410,6 +447,9 @@
 - id: ipa-congress
   name: International Pediatric Association Congress
   acronym: IPA
+  full_name: International Pediatric Association Congress
+  target: 전 세계 소아과 의사, 국제 아동보건 관계자
+  focus: 국제 아동보건·공중보건 비중
   fields:
   - pediatrics
   organizer: 'International Pediatric Association (2027 주관: Rwanda Paediatric Association)'
@@ -443,6 +483,9 @@
 - id: aap-nce
   name: AAP National Conference & Exhibition
   acronym: AAP NCE
+  full_name: American Academy of Pediatrics National Conference & Exhibition
+  target: 미국 소아과 임상의
+  focus: 임상 교육 중심, 분과별 초록 제출
   fields:
   - pediatrics
   organizer: American Academy of Pediatrics
@@ -476,6 +519,9 @@
 - id: wfpiccs-congress
   name: WFPICCS World Congress
   acronym: WFPICCS
+  full_name: World Federation of Pediatric Intensive and Critical Care Societies World Congress
+  target: 소아 중환자 의사와 간호사
+  focus: 중환자 전문
   fields:
   - pediatrics
   - nursing
@@ -509,6 +555,9 @@
 - id: eap-congress
   name: EAP Congress and MasterCourse
   acronym: EAP
+  full_name: European Academy of Paediatrics Congress and MasterCourse
+  target: 유럽 소아과 의사(일차·일반 소아과)
+  focus: 임상 교육 과정 성격이 강함
   fields:
   - pediatrics
   organizer: European Academy of Paediatrics (UEMS 소아과 분과)
@@ -542,6 +591,9 @@
 - id: amia-annual
   name: AMIA Annual Symposium
   acronym: AMIA
+  full_name: American Medical Informatics Association Annual Symposium
+  target: 의료정보학 연구자·임상정보 전문가(간호정보 포함)
+  focus: 의료정보학 대표 학회
   fields:
   - digital
   organizer: American Medical Informatics Association
@@ -575,6 +627,9 @@
 - id: amia-amplify
   name: AMIA Amplify Informatics Conference (Informatics Summit + Clinical Informatics Conference)
   acronym: AMIA Amplify
+  full_name: AMIA Amplify Informatics Conference (Informatics Summit + Clinical Informatics Conference)
+  target: 임상정보 실무자, 중개·데이터과학 연구자
+  focus: 실무 적용·데이터과학
   fields:
   - digital
   organizer: American Medical Informatics Association
@@ -608,6 +663,9 @@
 - id: medinfo
   name: MEDINFO – World Congress on Medical and Health Informatics
   acronym: MEDINFO
+  full_name: World Congress on Medical and Health Informatics
+  target: 전 세계 의료정보학 연구자
+  focus: 의료정보학 전반, 격년
   fields:
   - digital
   organizer: International Medical Informatics Association (IMIA)
@@ -641,6 +699,9 @@
 - id: mie
   name: Medical Informatics Europe
   acronym: MIE
+  full_name: Medical Informatics Europe
+  target: 유럽 의료정보학 연구자
+  focus: 의료정보학 전반
   fields:
   - digital
   organizer: European Federation for Medical Informatics (EFMI)
@@ -674,6 +735,9 @@
 - id: ni
   name: International Congress on Nursing Informatics
   acronym: NI
+  full_name: International Congress on Nursing Informatics
+  target: 간호정보학 연구자·실무자
+  focus: 간호정보 전문
   fields:
   - digital
   - nursing
@@ -707,6 +771,9 @@
 - id: isrii
   name: ISRII Scientific Meeting
   acronym: ISRII
+  full_name: International Society for Research on Internet Interventions Scientific Meeting
+  target: 디지털 중재 연구자(심리·행동·보건)
+  focus: 앱·웹 기반 중재 연구
   fields:
   - digital
   organizer: International Society for Research on Internet Interventions
@@ -740,6 +807,9 @@
 - id: sbm
   name: Society of Behavioral Medicine Annual Meeting
   acronym: SBM
+  full_name: Society of Behavioral Medicine Annual Meeting & Scientific Sessions
+  target: 행동의학 연구자(심리·보건·간호)
+  focus: 건강행동 중재, 디지털 헬스 영역 있음
   fields:
   - digital
   organizer: Society of Behavioral Medicine
@@ -773,6 +843,9 @@
 - id: ania
   name: ANIA Annual Conference
   acronym: ANIA
+  full_name: American Nursing Informatics Association Annual Conference
+  target: 미국 간호정보 실무자
+  focus: 실무 중심
   fields:
   - digital
   - nursing
