@@ -1,7 +1,7 @@
 {
  "conferences": {
   "icn-congress": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://icncongress.org/",
@@ -15,7 +15,7 @@
    "last_ok": null
   },
   "sigma-inrc": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
@@ -43,10 +43,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "sigma-convention": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.sigmanursing.org/events/biennial-convention",
@@ -69,10 +69,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "eafons": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://ns.mahidol.ac.th/eafons2027/abstract.html",
@@ -94,10 +94,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "ifnc": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
@@ -125,10 +125,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "rcn-inrc": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927",
@@ -143,10 +143,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "icn-npapn": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://icnnpapnnetwork.wildapricot.org/page-1075375",
@@ -161,10 +161,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "coinn": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.coinnurses.org/",
@@ -174,10 +174,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "nann": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://nann.org/education/submit-abstract/",
@@ -218,10 +218,10 @@
      "new": "2027-10-05"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "spn": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.pedsnurses.org/abstract-submission",
@@ -249,10 +249,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "pnae-congress": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://pnae.eu/pnae-congresses/",
@@ -293,10 +293,10 @@
      "new": "2027-04-30"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "enrs": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://enrs2027conference.oa-event.com/",
@@ -311,10 +311,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "accypn": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.accypn.org.au/call-for-abstracts",
@@ -329,10 +329,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "pas-meeting": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.pas-meeting.org/2027-abstracts/",
@@ -347,10 +347,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "eaps-congress": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://eaps2027.kenes.com/",
@@ -373,10 +373,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "espnic-congress": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.mcascientificevents.eu/espnic/welcome/",
@@ -405,10 +405,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "ipa-congress": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://ipacongress.org/kigali/index.php",
@@ -444,10 +444,10 @@
      "new": "2027-09-13"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "aap-nce": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://aapexperience.org/abstracts/",
@@ -481,10 +481,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "wfpiccs-congress": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://wfpiccs.org/wfpiccs-congresses/",
@@ -499,10 +499,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "jens-congress": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
@@ -537,10 +537,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "rcpch-conference": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.rcpch.ac.uk/news-events/rcpch-conference/abstract-guidelines",
@@ -568,10 +568,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "hot-topics-neonatology": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://hottopicsinneonatology.nemours.org/posters-abstracts.html",
@@ -612,10 +612,10 @@
      "new": "2026-12-09"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "eap-congress": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://eap-congress.org/abstracts/",
@@ -643,10 +643,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "aspr-congress": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.congre.co.jp/aspr2027/",
@@ -656,10 +656,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "apcp": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://a-p-p-a.org/",
@@ -695,10 +695,10 @@
      "new": "2027-03-18"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "amia-annual": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/annual-symposium",
@@ -711,7 +711,7 @@
    "last_ok": null
   },
   "amia-amplify": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/2027-amplify-informatics-conference/summit-proposals",
@@ -729,7 +729,7 @@
    "last_ok": null
   },
   "medinfo": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.medinfo-2027.org/abstracts.php",
@@ -770,10 +770,10 @@
      "new": "2027-04-30"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "mie": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://mie2027.efmi.org/call-for-papers",
@@ -808,10 +808,10 @@
      "new": "2027-01-26"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "ni": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/nursing-informatics-2028",
@@ -824,7 +824,7 @@
    "last_ok": null
   },
   "ieee-ichi": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://ichi2027.github.io/ICHI2027/",
@@ -854,10 +854,10 @@
      "new": "2027-01-25"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "ieee-icdh": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://services.conferences.computer.org/2026/icdh/icdh-call-for-papers/",
@@ -872,10 +872,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "isrii": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://isrii.org/event/isriis-15th-scientific-meeting/",
@@ -910,10 +910,10 @@
      "new": "2027-09-21"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "chil": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://chil.ahli.cc/submit/call-for-papers/",
@@ -954,10 +954,10 @@
      "new": "2027-01-15"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "sbm": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
@@ -998,10 +998,10 @@
      "new": "2026-11-20"
     }
    ],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   },
   "ania": {
-   "checked_at": "2026-12-05T05:35:01+00:00",
+   "checked_at": "2026-12-05T05:47:13+00:00",
    "pages": [
     {
      "url": "https://www.ania.org/events/2027-ania-annual-conference",
@@ -1011,8 +1011,8 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:35:01+00:00"
+   "last_ok": "2026-12-05T05:47:13+00:00"
   }
  },
- "updated": "2026-12-05T05:35:01+00:00"
+ "updated": "2026-12-05T05:47:13+00:00"
 }
