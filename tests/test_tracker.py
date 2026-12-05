@@ -152,7 +152,7 @@ def test_workshop_and_account_deadlines_not_taken():
 
 
 def test_free_ai_excerpt_keeps_date_lines_within_budget():
-    from tracker import ghmodels
+    from tracker import gemini
     text = "\n".join(["menu"] * 50 + ["Abstract submission deadline", "15 January 2027"] + ["footer"] * 50)
-    out = ghmodels.excerpt(text, 500)
+    out = gemini.excerpt(text, 500)
     assert "15 January 2027" in out and "Abstract submission deadline" in out and len(out) <= 500

@@ -12,7 +12,7 @@ import requests
 import yaml
 
 from . import extract as rules
-from . import ghmodels, llm
+from . import gemini, llm
 
 ROOT = Path(__file__).resolve().parent.parent
 CONF_FILE = ROOT / "conferences.yaml"
@@ -131,9 +131,9 @@ def run(only: str | None = None, today: date | None = None) -> None:
     today = today or date.today()
     confs = load_conferences()
     state = load_state()
-    # 유료 Claude 키가 있으면 그것을, 없으면 무료 GitHub Models 를, 둘 다 없으면 규칙만 쓴다
-    ai = llm if llm.available() else ghmodels if ghmodels.available() else None
-    how = {llm: f"Claude({llm.MODEL}) + 규칙", ghmodels: f"GitHub Models({ghmodels.MODEL}) + 규칙"}
+    # 유료 Claude 키가 있으면 그것을, 없으면 무료 Gemini 키를, 둘 다 없으면 규칙만 쓴다
+    ai = llm if llm.available() else gemini if gemini.available() else None
+    how = {llm: f"Claude({llm.MODEL}) + 규칙", gemini: f"Gemini 무료({gemini.MODEL}) + 규칙"}
     print(f"크롤링 시작: {len(confs)}개 학회, 추출 방식 = {how.get(ai, '규칙')}")
     session = requests.Session()
     session.headers["User-Agent"] = UA

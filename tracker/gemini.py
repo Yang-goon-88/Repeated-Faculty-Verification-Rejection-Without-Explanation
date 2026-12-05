@@ -1,8 +1,9 @@
-"""(무료) GitHub Models 로 페이지에서 일정을 추출한다.
+"""(무료) Google Gemini API 무료 등급으로 페이지에서 일정을 추출한다.
 
-GitHub Actions 가 기본으로 주는 토큰(GITHUB_TOKEN, models: read 권한)만으로 쓸 수 있어
-별도 가입·결제·키 등록이 필요 없다. 무료 등급은 요청 크기와 하루 호출 수에 제한이 있으므로
-페이지 전체가 아니라 날짜·초록 관련 문장 주변만 잘라 보낸다.
+Google AI Studio 에서 결제 수단 없이 키를 만들 수 있다. 무료 등급에는 분당·하루 호출 제한이
+있으므로 페이지 전체가 아니라 날짜·초록 관련 문장 주변만 잘라 보내고, 호출 사이에 쉰다.
+무료 등급으로 보낸 내용은 Google 제품 개선에 쓰일 수 있으나, 여기서 보내는 것은 공개된
+학회 웹페이지 본문뿐이다.
 
 llm.py(Claude)와 마찬가지로, 모델이 댄 근거 문장이 실제 페이지에 있을 때만 값을 받아들인다.
 """
@@ -16,15 +17,15 @@ from datetime import date
 
 import requests
 
-ENDPOINT = "https://models.github.ai/inference/chat/completions"
-MODEL = os.environ.get("GITHUB_MODELS_MODEL", "openai/gpt-4o-mini")
-MAX_CHARS = 14_000  # 무료 등급의 요청 크기 제한 안에 들어가도록
+MODEL = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
+ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+MAX_CHARS = 40_000  # 분당 토큰 제한을 넘지 않게
 FIELDS = ("start_date", "end_date", "abstract_open", "abstract_deadline")
 KEY = re.compile(r"abstract|submission|deadline|call for|important dates|key dates|20\d{2}", re.I)
 
 
 def available() -> bool:
-    return bool(os.environ.get("GITHUB_MODELS_TOKEN"))
+    return bool(os.environ.get("GEMINI_API_KEY"))
 
 
 def _norm(s: str) -> str:
@@ -64,22 +65,21 @@ def extract(conf_name: str, pages: list[tuple[str, str]], today: date) -> dict:
         "for both. Never guess, and never reuse dates of a past edition.\n" + body
     )
     resp = requests.post(
-        ENDPOINT, timeout=90,
-        headers={"Authorization": f"Bearer {os.environ['GITHUB_MODELS_TOKEN']}",
-                 "Accept": "application/vnd.github+json", "Content-Type": "application/json"},
-        json={"model": MODEL, "temperature": 0, "response_format": {"type": "json_object"},
-              "messages": [{"role": "user", "content": prompt}]})
-    time.sleep(5)  # 무료 등급의 분당 호출 제한을 넘지 않게
+        ENDPOINT.format(model=MODEL), timeout=120,
+        headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"},
+        json={"contents": [{"parts": [{"text": prompt}]}],
+              "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
+    time.sleep(7)  # 무료 등급의 분당 호출 제한을 넘지 않게
     if resp.status_code != 200:
-        raise RuntimeError(f"GitHub Models HTTP {resp.status_code}: {resp.text[:200]}")
+        raise RuntimeError(f"Gemini HTTP {resp.status_code}: {resp.text[:200]}")
     try:
-        content = resp.json()["choices"][0]["message"]["content"] or ""
+        content = resp.json()["candidates"][0]["content"]["parts"][0]["text"] or ""
     except (ValueError, KeyError, IndexError):
-        raise RuntimeError(f"GitHub Models 응답 형식 오류 ({resp.headers.get('content-type')}): "
+        raise RuntimeError(f"Gemini 응답 형식 오류 ({resp.headers.get('content-type')}): "
                            f"{resp.text[:200]!r}")
     m = re.search(r"\{.*\}", content, re.S)  # ```json 울타리 등 군더더기 제거
     if not m:
-        raise RuntimeError(f"GitHub Models 가 JSON 을 주지 않음: {content[:200]!r}")
+        raise RuntimeError(f"Gemini 가 JSON 을 주지 않음: {content[:200]!r}")
     data = json.loads(m.group(0))
     haystack = _norm(" ".join(t for _, t in pages))
     out: dict = {}
