@@ -224,43 +224,6 @@
   notes: 개최일·도시는 검색 발췌 1건에만 근거해 신뢰도가 낮음. 2027 초록 공고 미발표(예년 기준 12월~3월 사이 예상).
   verified_on: '2026-12-05'
   needs_review: true
-- id: spn
-  name: Society of Pediatric Nurses Annual Conference
-  acronym: SPN
-  full_name: Society of Pediatric Nurses Annual Conference
-  target: 미국 아동간호사(임상)
-  focus: 아동간호 실무·근거기반 실무
-  fields:
-  - nursing
-  - pediatrics
-  organizer: Society of Pediatric Nurses (미국)
-  homepage: https://www.pedsnurses.org/annual-conference
-  abstract_url: https://www.pedsnurses.org/abstract-submission
-  edition: 37회, 2027
-  start_date: '2027-04-22'
-  end_date: '2027-04-24'
-  city: San Diego
-  country: USA
-  format: null
-  abstract_open: '2026-07-20'
-  abstract_deadline: '2026-10-16'
-  prev_abstract_open: null
-  prev_abstract_deadline: null
-  frequency: annual
-  credibility:
-    organizer_type: professional_society
-    first_held_year: null
-    edition_count: 37
-    abstracts_peer_reviewed: null
-    peer_review_note: null
-    abstracts_published_in: null
-    organizer_notes: 미국 아동간호사 전문 학회, Journal of Pediatric Nursing 이 공식 학술지
-  sources:
-  - https://www.pedsnurses.org/abstract-submission
-  - https://www.pedsnurses.org/calendar-of-events
-  notes: 2027 접수 마감됨. 올해는 late-breaking 접수 없음.
-  verified_on: '2026-12-05'
-  needs_review: true
 - id: pnae-congress
   name: PNAE Congress on Paediatric Nursing
   acronym: PNAE

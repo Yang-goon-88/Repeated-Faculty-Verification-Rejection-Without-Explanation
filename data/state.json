@@ -208,39 +208,6 @@
    "ai_hash": "e74b849c220dcbad",
    "last_ok": "2026-12-05T06:44:58+00:00"
   },
-  "spn": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://www.pedsnurses.org/abstract-submission",
-     "status": 200,
-     "chars": 8233
-    },
-    {
-     "url": "https://www.pedsnurses.org/annual-conference",
-     "status": 200,
-     "chars": 2117
-    }
-   ],
-   "found": {
-    "start_date": {
-     "value": "2027-04-22",
-     "snippet": "RACTS The Call for Abstracts for the Society of Pediatric Nurses (SPN) 37th Annual Conference , taking place in San Diego, California, from April 22-24, 2027, is open until Friday,",
-     "url": "https://www.pedsnurses.org/abstract-submission",
-     "method": "규칙"
-    },
-    "end_date": {
-     "value": "2027-04-24",
-     "snippet": "RACTS The Call for Abstracts for the Society of Pediatric Nurses (SPN) 37th Annual Conference , taking place in San Diego, California, from April 22-24, 2027, is open until Friday,",
-     "url": "https://www.pedsnurses.org/abstract-submission",
-     "method": "규칙"
-    }
-   },
-   "history": [],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
   "pnae-congress": {
    "checked_at": "2026-12-05T06:44:58+00:00",
    "pages": [
