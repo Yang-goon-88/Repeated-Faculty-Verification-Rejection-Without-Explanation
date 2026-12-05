@@ -208,26 +208,6 @@
    "ai_hash": "e74b849c220dcbad",
    "last_ok": "2026-12-05T06:44:58+00:00"
   },
-  "icn-npapn": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://icnnpapnnetwork.wildapricot.org/page-1075375",
-     "status": 200,
-     "chars": 3313
-    },
-    {
-     "url": "https://www.icn.ch/who-we-are/npapn-network",
-     "status": 200,
-     "chars": 3478
-    }
-   ],
-   "found": {},
-   "history": [],
-   "ai_found": {},
-   "ai_hash": "3143d4abeeab5363",
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
   "spn": {
    "checked_at": "2026-12-05T06:44:58+00:00",
    "pages": [
@@ -587,39 +567,6 @@
    "ai_hash": "556d015cb99ba87b",
    "last_ok": "2026-12-05T06:44:58+00:00"
   },
-  "rcpch-conference": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://www.rcpch.ac.uk/news-events/rcpch-conference/abstract-guidelines",
-     "status": 200,
-     "chars": 24931
-    },
-    {
-     "url": "https://conference.rcpch.ac.uk/",
-     "status": 200,
-     "chars": 3538
-    }
-   ],
-   "found": {
-    "start_date": {
-     "value": "2027-05-19",
-     "snippet": "olleagues and be part of the conversations shaping the future of child health. Registration is open. Register for LEX Liverpool or online | 19-21 May 2027 About the conference Our CPD-approved event brings together paediatri",
-     "url": "https://conference.rcpch.ac.uk/",
-     "method": "규칙"
-    },
-    "end_date": {
-     "value": "2027-05-21",
-     "snippet": "olleagues and be part of the conversations shaping the future of child health. Registration is open. Register for LEX Liverpool or online | 19-21 May 2027 About the conference Our CPD-approved event brings together paediatri",
-     "url": "https://conference.rcpch.ac.uk/",
-     "method": "규칙"
-    }
-   },
-   "history": [],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
   "eap-congress": {
    "checked_at": "2026-12-05T06:44:58+00:00",
    "pages": [
@@ -664,62 +611,6 @@
     }
    },
    "ai_hash": "f8d696acce08454f",
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
-  "aspr-congress": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://www.congre.co.jp/aspr2027/",
-     "status": 200,
-     "chars": 518
-    }
-   ],
-   "found": {},
-   "history": [],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
-  "apcp": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://a-p-p-a.org/",
-     "status": 200,
-     "chars": 12350
-    }
-   ],
-   "found": {
-    "start_date": {
-     "value": "2027-03-15",
-     "snippet": "Venue: Melbourne, Australia 2027 Neonatal Ultrasound Course: Why, How and When an Ultrasound Image? Webinar Course Dates: March 15-18, 2027 Venue: ITALY The 20th Congress of the Asian Society for Pediatric Res",
-     "url": "https://a-p-p-a.org/",
-     "method": "규칙"
-    },
-    "end_date": {
-     "value": "2027-03-18",
-     "snippet": "Venue: Melbourne, Australia 2027 Neonatal Ultrasound Course: Why, How and When an Ultrasound Image? Webinar Course Dates: March 15-18, 2027 Venue: ITALY The 20th Congress of the Asian Society for Pediatric Res",
-     "url": "https://a-p-p-a.org/",
-     "method": "규칙"
-    }
-   },
-   "history": [
-    {
-     "at": "2026-12-05T05:23:59+00:00",
-     "field": "start_date",
-     "old": null,
-     "new": "2027-03-15"
-    },
-    {
-     "at": "2026-12-05T05:23:59+00:00",
-     "field": "end_date",
-     "old": null,
-     "new": "2027-03-18"
-    }
-   ],
-   "ai_found": {},
-   "ai_hash": null,
    "last_ok": "2026-12-05T06:44:58+00:00"
   },
   "amia-annual": {
@@ -858,61 +749,6 @@
    "ai_hash": null,
    "last_ok": null
   },
-  "ieee-ichi": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://ichi2027.github.io/ICHI2027/",
-     "status": 200,
-     "chars": 1037
-    }
-   ],
-   "found": {
-    "abstract_deadline": {
-     "value": "2027-01-25",
-     "snippet": "The exact dates for ICHI 2027 will be announced once finalized. Regular Paper Track Deadlines Abstract January 25, 2027 Full paper submission",
-     "url": "https://ichi2027.github.io/ICHI2027/",
-     "method": "규칙"
-    }
-   },
-   "history": [
-    {
-     "at": "2026-12-05T05:23:59+00:00",
-     "field": "abstract_deadline",
-     "old": null,
-     "new": "2026-12-15"
-    },
-    {
-     "at": "2026-12-05T05:30:27+00:00",
-     "field": "abstract_deadline",
-     "old": "2026-12-15",
-     "new": "2027-01-25"
-    }
-   ],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
-  "ieee-icdh": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://services.conferences.computer.org/2026/icdh/icdh-call-for-papers/",
-     "status": 200,
-     "chars": 6620
-    },
-    {
-     "url": "https://services.conferences.computer.org/2026/icdh/",
-     "status": 200,
-     "chars": 3788
-    }
-   ],
-   "found": {},
-   "history": [],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
   "isrii": {
    "checked_at": "2026-12-05T06:44:58+00:00",
    "pages": [
@@ -947,52 +783,6 @@
      "field": "start_date",
      "old": null,
      "new": "2027-09-21"
-    }
-   ],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
-  },
-  "chil": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
-   "pages": [
-    {
-     "url": "https://chil.ahli.cc/submit/call-for-papers/",
-     "status": 200,
-     "chars": 17266
-    },
-    {
-     "url": "https://chil.ahli.cc/",
-     "status": 200,
-     "chars": 1166
-    }
-   ],
-   "found": {
-    "start_date": {
-     "value": "2027-06-28",
-     "snippet": "CHIL conference June 28–30, 2027 Topics of Interest CHIL invites submissions on a broad range of topic",
-     "url": "https://chil.ahli.cc/submit/call-for-papers/",
-     "method": "규칙"
-    },
-    "end_date": {
-     "value": "2027-06-30",
-     "snippet": "CHIL conference June 28–30, 2027 Topics of Interest CHIL invites submissions on a broad range of topic",
-     "url": "https://chil.ahli.cc/submit/call-for-papers/",
-     "method": "규칙"
-    },
-    "abstract_deadline": {
-     "value": "2027-01-15",
-     "snippet": "ealthcare, public health, population health, and beyond. Important Dates Milestone Date OpenReview accounts created for all authors Friday, January 15, 2027 Submissions due Wednesday,",
-     "url": "https://chil.ahli.cc/submit/call-for-papers/",
-     "method": "규칙"
-    }
-   },
-   "history": [
-    {
-     "at": "2026-12-05T05:23:59+00:00",
-     "field": "abstract_deadline",
-     "old": null,
-     "new": "2027-01-15"
     }
    ],
    "ai_found": {},
