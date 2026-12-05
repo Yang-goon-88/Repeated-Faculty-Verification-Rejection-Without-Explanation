@@ -68,6 +68,7 @@ footer{margin-top:36px;color:var(--sub);font-size:12px}
 <div class="box"><ul class="up" id="upcoming"></ul></div>
 
 <h2>학술대회 <span class="sub" id="count"></span></h2>
+<div class="sub" id="window"></div>
 <div class="bar" id="filters"></div>
 <div id="list"></div>
 
@@ -166,13 +167,23 @@ function card(c) {
   return el("details", {class: "conf"}, sum, body);
 }
 
-const state = {field: "all", open: false, q: ""};
+// 조회하는 날 기준 앞으로 1년. 그 안에 학회가 열리거나 초록 일정(알람)이 하나라도 있으면 보여준다.
+const WINDOW = 365;
+const within = s => s && days(s) >= 0 && days(s) <= WINDOW;
+function inWindow(c) { const d = c.dates;
+  return within(d.start_date.value) || (d.end_date.value && days(d.start_date.value) < 0 && days(d.end_date.value) >= 0) ||
+    c.alerts.some(a => within(a.date) || within(a.target)); }
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const until = new Date(today); until.setDate(until.getDate() + WINDOW);
+document.getElementById("window").textContent =
+  `오늘부터 1년(${fmt(iso(today))} ~ ${fmt(iso(until))}) 안에 열리거나 초록 일정이 있는 학술대회입니다.`;
+const state = {field: "all", open: false, q: "", all: false};
 function isOpen(c) { const d = c.dates; return !c.call_closed && d.abstract_deadline.value && days(d.abstract_deadline.value) >= 0 &&
   (!d.abstract_open.value || days(d.abstract_open.value) <= 0) && d.abstract_deadline.status !== "estimated"; }
 function render() {
   const list = document.getElementById("list"); list.textContent = "";
   const q = state.q.toLowerCase();
-  const rows = DATA.conferences.filter(c => (state.field === "all" || c.fields.includes(state.field)) &&
+  const rows = DATA.conferences.filter(c => (state.all || inWindow(c)) && (state.field === "all" || c.fields.includes(state.field)) &&
     (!state.open || isOpen(c)) && (!q || [c.name, c.acronym, c.city, c.country, c.organizer].join(" ").toLowerCase().includes(q)));
   document.getElementById("count").textContent = `${rows.length}개`;
   rows.forEach(c => list.append(card(c)));
@@ -188,7 +199,10 @@ const ob = el("button", {class: "chip", "aria-pressed": "false"}, "지금 접수
 ob.onclick = () => { state.open = !state.open; ob.setAttribute("aria-pressed", state.open); render(); };
 const si = el("input", {type: "search", placeholder: "학회명·도시 검색", "aria-label": "검색"});
 si.oninput = () => { state.q = si.value; render(); };
-fb.append(ob, si);
+const hidden = DATA.conferences.filter(c => !inWindow(c)).length;
+const ab = el("button", {class: "chip", "aria-pressed": "false"}, `1년 밖·일정 미발표 포함 (+${hidden})`);
+ab.onclick = () => { state.all = !state.all; ab.setAttribute("aria-pressed", state.all); render(); };
+fb.append(ob, ab, si);
 render();
 </script>
 </body>

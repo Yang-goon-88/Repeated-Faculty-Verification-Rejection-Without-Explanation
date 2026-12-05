@@ -54,6 +54,7 @@ def build(resolved: list[dict], today: date | None = None, site_url: str = "") -
              "X-WR-CALDESC:초록 접수 시작·마감 알람과 학술대회 개최일", "X-WR-TIMEZONE:Asia/Seoul",
              "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
     cutoff = today - timedelta(days=30)
+    horizon = today + timedelta(days=365)  # 캘린더도 오늘부터 1년 치만 싣는다(매주 다시 만들어 굴러간다)
     for r in resolved:
         short = r["acronym"] or r["name"]
         cred = r["credibility"]
@@ -64,7 +65,7 @@ def build(resolved: list[dict], today: date | None = None, site_url: str = "") -
         d = r["dates"]
         year = (d["start_date"]["value"] or today).year
         for a in r["alerts"]:
-            if a["date"] < cutoff:
+            if not (cutoff <= a["date"] <= horizon):
                 continue
             mark = {"estimated": "(예상) ", "conflict": "(확인 필요) ", "auto": "(미확인) "}.get(a["status"], "")
             summary = f"{mark}[{a['label']}] {short}" + (" 다음 회차" if a["next_cycle"] else "")
@@ -77,7 +78,7 @@ def build(resolved: list[dict], today: date | None = None, site_url: str = "") -
             lines += _event(f"{r['id']}-{a['target'].year}-{a['code']}@conference-schedule-tracker", a["date"],
                             None, summary, desc, r["abstract_url"] or r["homepage"], stamp, True)
         s, e = d["start_date"]["value"], d["end_date"]["value"]
-        if s and (e or s) >= cutoff:
+        if s and (e or s) >= cutoff and s <= horizon:
             place = ", ".join(x for x in (r["city"], r["country"]) if x)
             lines += _event(f"{r['id']}-{year}-conf@conference-schedule-tracker", s, e,
                             f"[학회] {short}" + (f" · {place}" if place else ""),
