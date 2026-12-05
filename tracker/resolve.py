@@ -4,7 +4,7 @@
 - 둘이 같거나 크롤링 값이 없으면: 확인값 사용 → '확정'
   (단, needs_review 항목은 크롤링 값과 일치하기 전까지 '검색 확인')
 - 확인값이 없고 크롤링 값만 있으면: 크롤링 값 사용 → '자동추출'(사람 확인 전)
-- 둘이 다르면: 더 이른 날짜를 사용 → '충돌'. 마감일을 늦게 잘못 아는 것이 가장 위험하므로
+- 둘이 다르면: 초록 일정은 더 이른 날짜를, 개최일은 확인값을 사용 → '충돌'. 마감일을 늦게 잘못 아는 것이 가장 위험하므로
   항상 이른 쪽으로 알람을 건다.
 - 둘 다 없으면: 지난 회차 일정에 주기를 더해 추정 → '예상'. 그것도 없으면 '미발표'.
 """
@@ -66,7 +66,9 @@ def resolve_one(conf: dict, st: dict, today: date) -> dict:
             dates[f] = {"value": cr, "status": "auto", "snippet": info.get("snippet"),
                         "url": info.get("url"), "method": info.get("method")}
         elif cur and cr:
-            dates[f] = {"value": min(cur, cr), "status": "conflict", "curated": cur, "crawled": cr,
+            # 초록 일정은 이른 쪽으로(늦게 아는 것이 위험), 개최일은 사람이 확인한 값을 유지
+            pick = min(cur, cr) if f.startswith("abstract") else cur
+            dates[f] = {"value": pick, "status": "conflict", "curated": cur, "crawled": cr,
                         "snippet": info.get("snippet"), "url": info.get("url"),
                         "method": info.get("method")}
         else:

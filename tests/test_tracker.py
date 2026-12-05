@@ -135,3 +135,17 @@ def test_ics_is_valid_and_stable():
     assert "UID:x-2027-due-0@conference-schedule-tracker" in unfolded
     assert "DTSTART;VALUE=DATE:20270531" in unfolded
     assert "DTSTART;VALUE=DATE:20270901\r\nDTEND;VALUE=DATE:20270904" in unfolded
+
+
+def test_conference_date_conflict_keeps_curated_value():
+    r = resolve.resolve_one(conf(start_date="2028-06-20", end_date="2028-06-21"),
+                            state(start_date="2027-04-28", end_date="2027-04-30"), TODAY)
+    assert r["dates"]["start_date"]["value"] == date(2028, 6, 20)
+    assert r["dates"]["start_date"]["status"] == "conflict"
+
+
+def test_workshop_and_account_deadlines_not_taken():
+    r = ex("<p>Workshop proposal submission deadline: 15 December 2026</p>"
+           "<p>OpenReview account for paper submission due January 15, 2027</p>"
+           "<p>Poster abstract submission deadline: January 30, 2027</p>")
+    assert r["abstract_deadline"]["value"] == "2027-01-30"

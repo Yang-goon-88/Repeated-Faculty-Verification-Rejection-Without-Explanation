@@ -49,7 +49,8 @@ OPEN_KW = re.compile(r"\bopen(?:s|ed|ing)?\b|launch|now accepting|begins?\b", _F
 EXCLUDE_KW = re.compile(
     r"registration|early[- ]?bird|notif|acceptance|accepted|decision|hotel|housing|"
     r"late[- ]breaking|scholarship|award|grant|camera[- ]ready|sponsor|exhibit|"
-    r"visa|cancell?ation|refund|review(?:er)?s?\b", _F)
+    r"visa|cancell?ation|refund|review(?:er)?s?\b|workshop|tutorial|panel|symposi|"
+    r"doctoral|consortium|account|profile", _F)
 
 
 @dataclass
@@ -138,7 +139,7 @@ def find_mentions(text: str) -> list[Mention]:
     return out
 
 
-def _classify(ctx: str, before: bool) -> tuple[str | None, float]:
+def _classify(ctx: str, before: bool, strict: bool = True) -> tuple[str | None, float]:
     """날짜 앞(before=True) 또는 뒤 문맥으로 'deadline' / 'open' / None 을 판정한다."""
     if not ctx:
         return None, 0.0
@@ -152,7 +153,7 @@ def _classify(ctx: str, before: bool) -> tuple[str | None, float]:
     if "abstract" not in found:
         return None, 0.0
     # '등록 마감', 'late-breaking 초록 마감', '채택 통보' 같은 날짜는 버린다
-    if "exclude" in found and (found["exclude"] <= 60 or found["exclude"] <= found["abstract"]):
+    if strict and "exclude" in found and (found["exclude"] <= 60 or found["exclude"] <= found["abstract"]):
         return None, 0.0
     kinds = {k: v for k, v in found.items() if k in ("deadline", "open")}
     if not kinds:
@@ -187,16 +188,18 @@ def extract(html: str, today: date) -> dict:
                 snippets.setdefault(key, snippet)
             continue
         if lo <= m.start <= hi:
-            singles.append((m, snippet, _classify(text[b0:m.pos], True),
-                            _classify(text[m.endpos:a1], False)))
+            bctx, actx = text[b0:m.pos], text[m.endpos:a1]
+            singles.append((m, snippet, _classify(bctx, True), _classify(actx, False),
+                            _classify(bctx, True, False)[0], _classify(actx, False, False)[0]))
 
     # 페이지가 '설명 → 날짜' 순서인지 '날짜 → 설명' 순서(일정표)인지 먼저 정한다.
     # 한 페이지 안에서는 한 가지 순서만 쓰므로, 섞어서 읽으면 옆 칸의 설명을 잘못 붙이게 된다.
-    n_before = sum(1 for _, _, bf, _ in singles if bf[0])
-    n_after = sum(1 for _, _, _, af in singles if af[0])
-    first = next(((bf, af) for _, _, bf, af in singles if bf[0] or af[0]), None)
-    date_first = n_after > n_before or (n_after == n_before and first and not first[0][0])
-    for m, snippet, bf, af in singles:
+    # (순서 판정에는 제외어를 적용하지 않은 결과를 쓴다. 제외된 줄도 순서의 증거이기 때문)
+    n_before = sum(1 for x in singles if x[4])
+    n_after = sum(1 for x in singles if x[5])
+    first = next((x for x in singles if x[4] or x[5]), None)
+    date_first = n_after > n_before or (n_after == n_before and first and not first[4])
+    for m, snippet, bf, af, _, _ in singles:
         kind, score = af if date_first else bf
         if kind == "deadline":
             deadlines.append(Candidate(m.start, snippet, score))
