@@ -237,73 +237,6 @@
   notes: 2027년에는 열리지 않음. 2028년 9월 웰링턴 개최만 발표, 정확한 날짜·초록 공고 미발표.
   verified_on: '2026-12-05'
   needs_review: true
-- id: coinn
-  name: Council of International Neonatal Nurses Conference
-  acronym: COINN
-  fields:
-  - nursing
-  - pediatrics
-  organizer: Council of International Neonatal Nurses
-  homepage: https://www.coinnurses.org/
-  abstract_url: https://www.coinnurses.org/
-  edition: '2029'
-  start_date: null
-  end_date: null
-  city: Utsunomiya
-  country: Japan
-  format: null
-  abstract_open: null
-  abstract_deadline: null
-  prev_abstract_open: null
-  prev_abstract_deadline: '2025-12-15'
-  frequency: null
-  credibility:
-    organizer_type: international_federation
-    first_held_year: null
-    edition_count: 13
-    abstracts_peer_reviewed: null
-    peer_review_note: null
-    abstracts_published_in: null
-    organizer_notes: 신생아 간호사와 각국 신생아간호학회를 대표하는 국제 단체
-  sources:
-  - https://www.coinnurses.org/post/23-countries-one-shared-purpose-highlights-from-coinn-darwin-2026
-  notes: 다음 대회는 2029년 3월 일본 우쓰노미야로만 발표됨. 개최 간격이 불규칙해 추정하지 않음.
-  verified_on: '2026-12-05'
-  needs_review: true
-- id: nann
-  name: NANN Annual Conference
-  acronym: NANN
-  fields:
-  - nursing
-  - pediatrics
-  organizer: National Association of Neonatal Nurses (미국)
-  homepage: https://nann.org/
-  abstract_url: https://nann.org/education/submit-abstract/
-  edition: 43회, 2027
-  start_date: '2027-10-06'
-  end_date: '2027-10-08'
-  city: Las Vegas
-  country: USA
-  format: null
-  abstract_open: '2026-10-01'
-  abstract_deadline: '2027-01-05'
-  prev_abstract_open: null
-  prev_abstract_deadline: null
-  frequency: annual
-  credibility:
-    organizer_type: professional_society
-    first_held_year: null
-    edition_count: 43
-    abstracts_peer_reviewed: null
-    peer_review_note: null
-    abstracts_published_in: null
-    organizer_notes: 미국 신생아 간호사 전문 단체, Advances in Neonatal Care 발행
-  sources:
-  - https://nann.org/education/submit-abstract/
-  - https://nann.org/education/past-conferences/
-  notes: 현재 접수 중. 마감 2027-01-05. 미국 국내 학회이나 해외 제출 가능. 공식 페이지에 10/5~8 과 10/6~8 이 함께 적혀 있음(5일은 사전 행사로 보임).
-  verified_on: '2026-12-05'
-  needs_review: true
 - id: spn
   name: Society of Pediatric Nurses Annual Conference
   acronym: SPN
@@ -671,40 +604,6 @@
   notes: 2028 개최지·일정 미발표. 지난 회차 마감은 2/1에서 5/1로 연장됐음.
   verified_on: '2026-12-05'
   needs_review: true
-- id: jens-congress
-  name: Congress of joint European Neonatal Societies
-  acronym: jENS
-  fields:
-  - pediatrics
-  - nursing
-  organizer: ESPR·UENPS·GFCNI, 사무국 MCA Scientific Events
-  homepage: https://www.mcascientificevents.eu/jens/
-  abstract_url: https://www.mcascientificevents.eu/jens/abstract-submission/
-  edition: 7회, 2027
-  start_date: '2027-09-21'
-  end_date: '2027-09-25'
-  city: Bilbao
-  country: Spain
-  format: null
-  abstract_open: '2026-07-21'
-  abstract_deadline: '2027-03-31'
-  prev_abstract_open: null
-  prev_abstract_deadline: '2025-05-18'
-  frequency: biennial
-  credibility:
-    organizer_type: professional_society
-    first_held_year: null
-    edition_count: 7
-    abstracts_peer_reviewed: null
-    peer_review_note: null
-    abstracts_published_in: null
-    organizer_notes: 유럽 신생아 연구·주산기 학회와 환자 단체의 연합 학술대회
-  sources:
-  - https://mcascientificevents.eu/jens/abstract-submission/
-  - https://www.mcascientificevents.eu/jens/welcome/
-  notes: 현재 접수 중. 마감 2027-03-31. 일부 목록 사이트의 '베오그라드/10월'은 2025년 정보이므로 무시.
-  verified_on: '2026-12-05'
-  needs_review: true
 - id: rcpch-conference
   name: RCPCH Conference
   acronym: RCPCH
@@ -736,39 +635,6 @@
   - https://www.rcpch.ac.uk/news-events/rcpch-conference/abstract-guidelines
   - https://conference.rcpch.ac.uk/
   notes: 2027 접수 마감됨(9/6). 접수는 7월 말경 시작됐으나 정확한 날짜 미확인.
-  verified_on: '2026-12-05'
-  needs_review: true
-- id: hot-topics-neonatology
-  name: Hot Topics in Neonatology
-  acronym: HTN
-  fields:
-  - pediatrics
-  organizer: Nemours Children's Health
-  homepage: https://hottopicsinneonatology.nemours.org/
-  abstract_url: https://hottopicsinneonatology.nemours.org/posters-abstracts.html
-  edition: '2027'
-  start_date: '2027-12-05'
-  end_date: '2027-12-08'
-  city: null
-  country: USA
-  format: null
-  abstract_open: null
-  abstract_deadline: null
-  prev_abstract_open: '2026-04-03'
-  prev_abstract_deadline: '2026-10-02'
-  frequency: annual
-  credibility:
-    organizer_type: university
-    first_held_year: null
-    edition_count: null
-    abstracts_peer_reviewed: null
-    peer_review_note: null
-    abstracts_published_in: null
-    organizer_notes: 미국 비영리 소아병원 체계가 운영하는 신생아학 학술대회
-  sources:
-  - https://hottopicsinneonatology.nemours.org/posters-abstracts.html
-  - https://hottopicsinneonatology.nemours.org/
-  notes: 포스터 초록만 접수. 2027 초록 일정 미발표.
   verified_on: '2026-12-05'
   needs_review: true
 - id: eap-congress
