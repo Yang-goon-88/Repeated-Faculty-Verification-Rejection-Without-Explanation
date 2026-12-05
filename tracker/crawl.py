@@ -98,13 +98,13 @@ class AiBudget:
     """AI 호출을 아끼는 장치.
 
     - 페이지의 날짜·초록 관련 문장이 지난번과 같으면 호출하지 않고 지난 결과를 다시 쓴다.
-    - 한 번 실행에 AI_MAX_CALLS 회까지만 호출한다(기본 15). 못 한 학회는 다음 실행으로 넘어간다.
+    - 한 번 실행에 AI_MAX_CALLS 회까지만 호출한다(기본 20). 못 한 학회는 다음 실행으로 넘어간다.
     - 한도 초과(429) 응답을 받으면 그 실행에서는 더 호출하지 않는다.
     """
 
     def __init__(self, provider):
         self.provider = provider
-        self.left = int(os.environ.get("AI_MAX_CALLS") or 15)
+        self.left = int(os.environ.get("AI_MAX_CALLS") or 20)
         self.called = self.reused = self.skipped = self.failed = 0
 
     @staticmethod
