@@ -72,7 +72,15 @@ def extract(conf_name: str, pages: list[tuple[str, str]], today: date) -> dict:
     time.sleep(5)  # 무료 등급의 분당 호출 제한을 넘지 않게
     if resp.status_code != 200:
         raise RuntimeError(f"GitHub Models HTTP {resp.status_code}: {resp.text[:200]}")
-    data = json.loads(resp.json()["choices"][0]["message"]["content"])
+    try:
+        content = resp.json()["choices"][0]["message"]["content"] or ""
+    except (ValueError, KeyError, IndexError):
+        raise RuntimeError(f"GitHub Models 응답 형식 오류 ({resp.headers.get('content-type')}): "
+                           f"{resp.text[:200]!r}")
+    m = re.search(r"\{.*\}", content, re.S)  # ```json 울타리 등 군더더기 제거
+    if not m:
+        raise RuntimeError(f"GitHub Models 가 JSON 을 주지 않음: {content[:200]!r}")
+    data = json.loads(m.group(0))
     haystack = _norm(" ".join(t for _, t in pages))
     out: dict = {}
     for name in FIELDS:
