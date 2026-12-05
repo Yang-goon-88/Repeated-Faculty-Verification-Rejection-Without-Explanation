@@ -105,7 +105,7 @@ class AiBudget:
     def __init__(self, provider):
         self.provider = provider
         self.left = int(os.environ.get("AI_MAX_CALLS") or 15)
-        self.called = self.reused = self.skipped = 0
+        self.called = self.reused = self.skipped = self.failed = 0
 
     @staticmethod
     def fingerprint(texts: list[tuple[str, str]], today: date) -> str:
@@ -131,6 +131,10 @@ class AiBudget:
             if "429" in str(e) or "RateLimit" in type(e).__name__:
                 print("    [ai] 호출 한도 초과 → 이번 실행에서는 AI 호출을 멈춥니다")
                 self.left = 0
+            else:
+                self.left += 1  # 일시적 장애로 실패한 호출은 상한에서 빼지 않는다
+                self.called -= 1
+                self.failed += 1
             return {}, None  # 페이지가 바뀌었는데 다시 묻지 못했으면 옛 AI 값은 쓰지 않는다
         res = {f: {**v, "url": texts[0][0], "method": "AI"} for f, v in res.items()}
         return res, fp
@@ -235,5 +239,5 @@ def run(only: str | None = None, today: date | None = None) -> None:
     elif CHANGES_FILE.exists():
         CHANGES_FILE.unlink()
     if provider:
-        print(f"AI 호출 {ai.called}회 (변경 없어 재사용 {ai.reused}곳, 상한으로 다음 주로 미룸 {ai.skipped}곳)")
+        print(f"AI 호출 {ai.called}회 (변경 없어 재사용 {ai.reused}곳, 상한으로 다음 주로 미룸 {ai.skipped}곳, 일시 장애로 실패 {ai.failed}곳)")
     print(f"완료. 새로 감지된 변경 {len(changes)}건")

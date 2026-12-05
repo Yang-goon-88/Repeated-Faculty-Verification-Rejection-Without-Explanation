@@ -64,12 +64,22 @@ def extract(conf_name: str, pages: list[tuple[str, str]], today: date) -> dict:
         "excerpts that states the date. If a date is not stated for the next edition, use null "
         "for both. Never guess, and never reuse dates of a past edition.\n" + body
     )
-    resp = requests.post(
-        ENDPOINT.format(model=MODEL), timeout=120,
-        headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"},
-        json={"contents": [{"parts": [{"text": prompt}]}],
-              "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
-    time.sleep(7)  # 무료 등급의 분당 호출 제한을 넘지 않게
+    for attempt in (1, 2):  # 서버 과부하(503)·시간 초과는 흔하므로 한 번만 다시 시도한다
+        try:
+            resp = requests.post(
+                ENDPOINT.format(model=MODEL), timeout=120,
+                headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"],
+                         "Content-Type": "application/json"},
+                json={"contents": [{"parts": [{"text": prompt}]}],
+                      "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
+        except requests.Timeout:
+            if attempt == 2:
+                raise
+            resp = None
+        time.sleep(7)  # 무료 등급의 분당 호출 제한을 넘지 않게
+        if resp is not None and resp.status_code not in (500, 503):
+            break
+        time.sleep(20)
     if resp.status_code != 200:
         raise RuntimeError(f"Gemini HTTP {resp.status_code}: {resp.text[:200]}")
     try:
