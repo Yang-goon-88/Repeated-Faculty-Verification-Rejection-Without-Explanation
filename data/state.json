@@ -1,7 +1,7 @@
 {
  "conferences": {
   "icn-congress": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://icncongress.org/",
@@ -15,12 +15,12 @@
    "last_ok": null
   },
   "sigma-inrc": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
-     "url": "https://www.sigmanursing.org/connect-engage/meetings-events/congress/abstracts",
-     "status": 404,
-     "error": "HTTP 404"
+     "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
+     "status": 200,
+     "chars": 2502
     },
     {
      "url": "https://www.sigmanursing.org/events/international-nursing-research-congress",
@@ -31,28 +31,23 @@
    "found": {
     "start_date": {
      "value": "2027-07-16",
-     "snippet": "Learn more Save the Date 38th International Nursing Research Congress 16–18 July 2027 Dublin, Ireland Thank You for Being Part of Congress 2026 For three i",
-     "url": "https://www.sigmanursing.org/events/international-nursing-research-congress",
+     "snippet": "Global Community Awards & Grants About Join Sigma Renew Shop Donate Engage Sponsor Contact Us 38th International Nursing Research Congress 16–18 July 2027 · Dublin, Ireland Home / Upcoming Events & Webinars / 38th Internatio",
+     "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
      "method": "규칙"
     },
     "end_date": {
      "value": "2027-07-18",
-     "snippet": "Learn more Save the Date 38th International Nursing Research Congress 16–18 July 2027 Dublin, Ireland Thank You for Being Part of Congress 2026 For three i",
-     "url": "https://www.sigmanursing.org/events/international-nursing-research-congress",
+     "snippet": "Global Community Awards & Grants About Join Sigma Renew Shop Donate Engage Sponsor Contact Us 38th International Nursing Research Congress 16–18 July 2027 · Dublin, Ireland Home / Upcoming Events & Webinars / 38th Internatio",
+     "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
      "method": "규칙"
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "sigma-convention": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
-    {
-     "url": "https://www.sigmanursing.org/connect-engage/meetings-events/convention/abstracts",
-     "status": 404,
-     "error": "HTTP 404"
-    },
     {
      "url": "https://www.sigmanursing.org/events/biennial-convention",
      "status": 200,
@@ -74,10 +69,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "eafons": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://ns.mahidol.ac.th/eafons2027/abstract.html",
@@ -99,10 +94,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "ifnc": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
@@ -130,10 +125,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "rcn-inrc": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927",
@@ -148,10 +143,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "icn-npapn": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://icnnpapnnetwork.wildapricot.org/page-1075375",
@@ -166,10 +161,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "coinn": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.coinnurses.org/",
@@ -179,10 +174,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "nann": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://nann.org/education/submit-abstract/",
@@ -223,10 +218,10 @@
      "new": "2027-10-05"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "spn": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.pedsnurses.org/abstract-submission",
@@ -254,10 +249,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "pnae-congress": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://pnae.eu/pnae-congresses/",
@@ -298,10 +293,10 @@
      "new": "2027-04-30"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "enrs": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://enrs2027conference.oa-event.com/",
@@ -316,10 +311,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "accypn": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.accypn.org.au/call-for-abstracts",
@@ -334,10 +329,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "pas-meeting": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.pas-meeting.org/2027-abstracts/",
@@ -352,10 +347,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "eaps-congress": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://eaps2027.kenes.com/",
@@ -378,18 +373,20 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "espnic-congress": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.mcascientificevents.eu/espnic/welcome/",
-     "error": "ConnectTimeout"
+     "status": 202,
+     "error": "HTTP 202"
     },
     {
      "url": "https://www.mcascientificevents.eu/espnic/",
-     "error": "ConnectTimeout"
+     "status": 202,
+     "error": "HTTP 202"
     }
    ],
    "found": {},
@@ -397,7 +394,7 @@
    "last_ok": null
   },
   "ipa-congress": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://ipacongress.org/kigali/index.php",
@@ -433,10 +430,10 @@
      "new": "2027-09-13"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "aap-nce": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://aapexperience.org/abstracts/",
@@ -470,10 +467,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "wfpiccs-congress": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://wfpiccs.org/wfpiccs-congresses/",
@@ -488,18 +485,20 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "jens-congress": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.mcascientificevents.eu/jens/abstract-submission/",
-     "error": "ConnectTimeout"
+     "status": 202,
+     "error": "HTTP 202"
     },
     {
      "url": "https://www.mcascientificevents.eu/jens/",
-     "error": "ConnectTimeout"
+     "status": 202,
+     "error": "HTTP 202"
     }
    ],
    "found": {},
@@ -507,7 +506,7 @@
    "last_ok": null
   },
   "rcpch-conference": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.rcpch.ac.uk/news-events/rcpch-conference/abstract-guidelines",
@@ -535,10 +534,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "hot-topics-neonatology": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://hottopicsinneonatology.nemours.org/posters-abstracts.html",
@@ -579,10 +578,10 @@
      "new": "2026-12-09"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "eap-congress": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://eap-congress.org/abstracts/",
@@ -610,10 +609,10 @@
     }
    },
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "aspr-congress": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.congre.co.jp/aspr2027/",
@@ -623,10 +622,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "apcp": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://a-p-p-a.org/",
@@ -662,10 +661,10 @@
      "new": "2027-03-18"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "amia-annual": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/annual-symposium",
@@ -678,7 +677,7 @@
    "last_ok": null
   },
   "amia-amplify": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/2027-amplify-informatics-conference/summit-proposals",
@@ -696,7 +695,7 @@
    "last_ok": null
   },
   "medinfo": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.medinfo-2027.org/abstracts.php",
@@ -723,17 +722,24 @@
      "method": "규칙"
     },
     "abstract_deadline": {
-     "value": "2027-01-31",
-     "snippet": "Call for Submissions Tuesday 02 31 Jan 2027 Submission Deadline for papers and posters, panels and workshop Frida",
+     "value": "2027-04-30",
+     "snippet": "Emerging Technologies & AI-generated Tracks Submission Deadline Friday 04 30 Apr 2027 Registration Deadline for Presenting Authors Friday 05",
      "url": "https://www.medinfo-2027.org/abstracts.php",
      "method": "규칙"
     }
    },
-   "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "history": [
+    {
+     "at": "2026-12-05T05:30:27+00:00",
+     "field": "abstract_deadline",
+     "old": "2027-01-31",
+     "new": "2027-04-30"
+    }
+   ],
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "mie": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://mie2027.efmi.org/call-for-papers",
@@ -758,12 +764,6 @@
      "snippet": "ease see the MIE 2027 Key Dates page. We invite submissions for Medical Informatics Europe (MIE) 2027, to be held in Tallinn, Estonia, from 26 to 30 April 2027. The conference theme, e mpowering people with trusted, sustainable,",
      "url": "https://mie2027.efmi.org/call-for-papers",
      "method": "규칙"
-    },
-    "abstract_deadline": {
-     "value": "2027-01-26",
-     "snippet": "monstrations are open! Submit your proposal through Online Registry: Submission deadlines: Panels, workshops, tutorials and demonstrations: 26 January 2027 Notification of acceptance for panels, workshops, tutorials and demon",
-     "url": "https://mie2027.efmi.org/call-for-papers",
-     "method": "규칙"
     }
    },
    "history": [
@@ -774,10 +774,10 @@
      "new": "2027-01-26"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "ni": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/nursing-informatics-2028",
@@ -790,7 +790,7 @@
    "last_ok": null
   },
   "ieee-ichi": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://ichi2027.github.io/ICHI2027/",
@@ -800,8 +800,8 @@
    ],
    "found": {
     "abstract_deadline": {
-     "value": "2026-12-15",
-     "snippet": "Calls for Participation Call for Workshops Workshop proposals due December 15, 2026 (ET; to be confirmed). Patient–Trial Matching Health Data Challenge R",
+     "value": "2027-01-25",
+     "snippet": "The exact dates for ICHI 2027 will be announced once finalized. Regular Paper Track Deadlines Abstract January 25, 2027 Full paper submission",
      "url": "https://ichi2027.github.io/ICHI2027/",
      "method": "규칙"
     }
@@ -812,12 +812,18 @@
      "field": "abstract_deadline",
      "old": null,
      "new": "2026-12-15"
+    },
+    {
+     "at": "2026-12-05T05:30:27+00:00",
+     "field": "abstract_deadline",
+     "old": "2026-12-15",
+     "new": "2027-01-25"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "ieee-icdh": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://services.conferences.computer.org/2026/icdh/icdh-call-for-papers/",
@@ -832,10 +838,10 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "isrii": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://isrii.org/event/isriis-15th-scientific-meeting/",
@@ -870,10 +876,10 @@
      "new": "2027-09-21"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "chil": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://chil.ahli.cc/submit/call-for-papers/",
@@ -914,10 +920,10 @@
      "new": "2027-01-15"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "sbm": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
@@ -958,10 +964,10 @@
      "new": "2026-11-20"
     }
    ],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   },
   "ania": {
-   "checked_at": "2026-12-05T05:23:59+00:00",
+   "checked_at": "2026-12-05T05:30:27+00:00",
    "pages": [
     {
      "url": "https://www.ania.org/events/2027-ania-annual-conference",
@@ -971,8 +977,8 @@
    ],
    "found": {},
    "history": [],
-   "last_ok": "2026-12-05T05:23:59+00:00"
+   "last_ok": "2026-12-05T05:30:27+00:00"
   }
  },
- "updated": "2026-12-05T05:23:59+00:00"
+ "updated": "2026-12-05T05:30:27+00:00"
 }
