@@ -1,7 +1,7 @@
 {
  "conferences": {
   "icn-congress": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://icncongress.org/",
@@ -17,7 +17,7 @@
    "last_ok": null
   },
   "sigma-inrc": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
@@ -33,24 +33,37 @@
    "found": {
     "start_date": {
      "value": "2027-07-16",
-     "snippet": "Global Community Awards & Grants About Join Sigma Renew Shop Donate Engage Sponsor Contact Us 38th International Nursing Research Congress 16–18 July 2027 · Dublin, Ireland Home / Upcoming Events & Webinars / 38th Internatio",
+     "snippet": "16–18 July 2027",
      "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-07-18",
-     "snippet": "Global Community Awards & Grants About Join Sigma Renew Shop Donate Engage Sponsor Contact Us 38th International Nursing Research Congress 16–18 July 2027 · Dublin, Ireland Home / Upcoming Events & Webinars / 38th Internatio",
+     "snippet": "16–18 July 2027",
      "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-07-16",
+     "snippet": "16–18 July 2027",
+     "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-07-18",
+     "snippet": "16–18 July 2027",
+     "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "264ccf9267fc6267",
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "sigma-convention": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://www.sigmanursing.org/events/biennial-convention",
@@ -100,10 +113,10 @@
     }
    },
    "ai_hash": "71bcca8637dd5eed",
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "eafons": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://ns.mahidol.ac.th/eafons2027/abstract.html",
@@ -127,10 +140,10 @@
    "history": [],
    "ai_found": {},
    "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "ifnc": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
@@ -160,10 +173,10 @@
    "history": [],
    "ai_found": {},
    "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "rcn-inrc": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927",
@@ -206,10 +219,10 @@
     }
    },
    "ai_hash": "e74b849c220dcbad",
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "pnae-congress": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://pnae.eu/pnae-congresses/",
@@ -265,10 +278,10 @@
     }
    },
    "ai_hash": "5358ff381657b143",
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "pas-meeting": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://www.pas-meeting.org/2027-abstracts/",
@@ -285,10 +298,10 @@
    "history": [],
    "ai_found": {},
    "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "eaps-congress": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://eaps2027.kenes.com/",
@@ -299,24 +312,37 @@
    "found": {
     "start_date": {
      "value": "2027-09-16",
-     "snippet": "ies through collaboration with leading international organisations. IMPORTANT DATES Registration Savings Deadline : Coming soon EAPS 2027 : 16-19 September 2027 subscribe WARNING There is an increasing number of fraudulent website",
+     "snippet": "16-19 September 2027",
      "url": "https://eaps2027.kenes.com/",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-09-19",
-     "snippet": "ies through collaboration with leading international organisations. IMPORTANT DATES Registration Savings Deadline : Coming soon EAPS 2027 : 16-19 September 2027 subscribe WARNING There is an increasing number of fraudulent website",
+     "snippet": "16-19 September 2027",
      "url": "https://eaps2027.kenes.com/",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-09-16",
+     "snippet": "16-19 September 2027",
+     "url": "https://eaps2027.kenes.com/",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-09-19",
+     "snippet": "16-19 September 2027",
+     "url": "https://eaps2027.kenes.com/",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "1927b078859c6634",
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "espnic-congress": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://www.mcascientificevents.eu/espnic/welcome/",
@@ -360,10 +386,10 @@
     }
    },
    "ai_hash": "a72918785ad954db",
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "ipa-congress": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://ipacongress.org/kigali/index.php",
@@ -414,10 +440,10 @@
     }
    },
    "ai_hash": "3cc8e24ee5519479",
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "aap-nce": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://aapexperience.org/abstracts/",
@@ -472,10 +498,10 @@
     }
    },
    "ai_hash": "7de29a53abf65a1d",
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "wfpiccs-congress": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://wfpiccs.org/wfpiccs-congresses/",
@@ -492,10 +518,10 @@
    "history": [],
    "ai_found": {},
    "ai_hash": "556d015cb99ba87b",
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "eap-congress": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://eap-congress.org/abstracts/",
@@ -538,10 +564,10 @@
     }
    },
    "ai_hash": "f8d696acce08454f",
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "amia-annual": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/annual-symposium",
@@ -556,7 +582,7 @@
    "last_ok": null
   },
   "amia-amplify": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/2027-amplify-informatics-conference/summit-proposals",
@@ -576,7 +602,7 @@
    "last_ok": null
   },
   "medinfo": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://www.medinfo-2027.org/abstracts.php",
@@ -592,21 +618,27 @@
    "found": {
     "start_date": {
      "value": "2027-08-29",
-     "snippet": "Scientific Tracks and Abstracts | MEDINFO 2027 M E D I N F O 2 0 2 7 August 29 – September 2, 2027 · Dubai Home About Call for Submissions Visit us Discover Dubai Visa",
+     "snippet": "August 29 – September 2, 2027",
      "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-09-02",
-     "snippet": "Scientific Tracks and Abstracts | MEDINFO 2027 M E D I N F O 2 0 2 7 August 29 – September 2, 2027 · Dubai Home About Call for Submissions Visit us Discover Dubai Visa",
+     "snippet": "August 29 – September 2, 2027",
      "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "규칙"
+     "method": "AI"
     },
     "abstract_deadline": {
-     "value": "2027-04-30",
-     "snippet": "Emerging Technologies & AI-generated Tracks Submission Deadline Friday 04 30 Apr 2027 Registration Deadline for Presenting Authors Friday 05",
+     "value": "2027-01-31",
+     "snippet": "Submission Deadline for papers and posters, panels and workshop\nSunday\n31 Jan 2027",
      "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "규칙"
+     "method": "AI"
+    },
+    "abstract_open": {
+     "value": "2026-11-10",
+     "snippet": "Call for Submissions\nNext\nTuesday\n10 Nov 2026",
+     "url": "https://www.medinfo-2027.org/abstracts.php",
+     "method": "AI"
     }
    },
    "history": [
@@ -617,12 +649,37 @@
      "new": "2027-04-30"
     }
    ],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-08-29",
+     "snippet": "August 29 – September 2, 2027",
+     "url": "https://www.medinfo-2027.org/abstracts.php",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-09-02",
+     "snippet": "August 29 – September 2, 2027",
+     "url": "https://www.medinfo-2027.org/abstracts.php",
+     "method": "AI"
+    },
+    "abstract_open": {
+     "value": "2026-11-10",
+     "snippet": "Call for Submissions\nNext\nTuesday\n10 Nov 2026",
+     "url": "https://www.medinfo-2027.org/abstracts.php",
+     "method": "AI"
+    },
+    "abstract_deadline": {
+     "value": "2027-01-31",
+     "snippet": "Submission Deadline for papers and posters, panels and workshop\nSunday\n31 Jan 2027",
+     "url": "https://www.medinfo-2027.org/abstracts.php",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "c20c63f00917b843",
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "mie": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://mie2027.efmi.org/call-for-papers",
@@ -659,10 +716,10 @@
    ],
    "ai_found": {},
    "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "ni": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/nursing-informatics-2028",
@@ -677,7 +734,7 @@
    "last_ok": null
   },
   "isrii": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://isrii.org/event/isriis-15th-scientific-meeting/",
@@ -687,7 +744,7 @@
     {
      "url": "https://isrii.org/",
      "status": 200,
-     "chars": 2775
+     "chars": 2773
     }
    ],
    "found": {
@@ -714,10 +771,10 @@
    ],
    "ai_found": {},
    "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "sbm": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
@@ -760,10 +817,10 @@
    ],
    "ai_found": {},
    "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
   },
   "ania": {
-   "checked_at": "2026-12-05T06:44:58+00:00",
+   "checked_at": "2026-12-07T02:34:58+00:00",
    "pages": [
     {
      "url": "https://www.ania.org/events/2027-ania-annual-conference",
@@ -775,8 +832,23 @@
    "history": [],
    "ai_found": {},
    "ai_hash": null,
-   "last_ok": "2026-12-05T06:44:58+00:00"
+   "last_ok": "2026-12-07T02:34:58+00:00"
+  },
+  "netnep": {
+   "checked_at": "2026-12-07T02:34:58+00:00",
+   "pages": [
+    {
+     "url": "https://www.elsevier.com/events/conferences/all/international-nurse-education-conference",
+     "status": 200,
+     "chars": 9193
+    }
+   ],
+   "found": {},
+   "history": [],
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-07T02:34:58+00:00"
   }
  },
- "updated": "2026-12-05T06:44:58+00:00"
+ "updated": "2026-12-07T02:34:58+00:00"
 }
