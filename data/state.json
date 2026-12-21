@@ -1,7 +1,7 @@
 {
  "conferences": {
   "icn-congress": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://icncongress.org/",
@@ -17,176 +17,189 @@
    "last_ok": null
   },
   "sigma-inrc": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
      "status": 200,
-     "chars": 2502
+     "chars": 3362
     },
     {
      "url": "https://www.sigmanursing.org/events/international-nursing-research-congress",
      "status": 200,
-     "chars": 2312
+     "chars": 2497
     }
    ],
    "found": {
     "start_date": {
      "value": "2027-07-16",
-     "snippet": "16–18 July 2027",
+     "snippet": "Global Community Awards & Grants About Join Sigma Renew Shop Donate Engage Sponsor Contact Us 38th International Nursing Research Congress 16–18 July 2027 · Dublin, Ireland Home / Upcoming Events & Webinars / 38th Internatio",
      "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
-     "method": "AI"
+     "method": "규칙"
     },
     "end_date": {
      "value": "2027-07-18",
-     "snippet": "16–18 July 2027",
+     "snippet": "Global Community Awards & Grants About Join Sigma Renew Shop Donate Engage Sponsor Contact Us 38th International Nursing Research Congress 16–18 July 2027 · Dublin, Ireland Home / Upcoming Events & Webinars / 38th Internatio",
      "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
-     "method": "AI"
-    }
-   },
-   "history": [],
-   "ai_found": {
-    "start_date": {
-     "value": "2027-07-16",
-     "snippet": "16–18 July 2027",
-     "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
-     "method": "AI"
-    },
-    "end_date": {
-     "value": "2027-07-18",
-     "snippet": "16–18 July 2027",
-     "url": "https://www.sigmanursing.org/events/38th-international-nursing-research-congress",
-     "method": "AI"
-    }
-   },
-   "ai_hash": "264ccf9267fc6267",
-   "last_ok": "2026-12-07T02:34:58+00:00"
-  },
-  "sigma-convention": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
-   "pages": [
-    {
-     "url": "https://www.sigmanursing.org/events/biennial-convention",
-     "status": 200,
-     "chars": 2789
-    }
-   ],
-   "found": {
-    "start_date": {
-     "value": "2027-10-29",
-     "snippet": "29 October – 1 November 2027",
-     "url": "https://www.sigmanursing.org/events/biennial-convention",
-     "method": "AI"
-    },
-    "end_date": {
-     "value": "2027-11-01",
-     "snippet": "29 October – 1 November 2027",
-     "url": "https://www.sigmanursing.org/events/biennial-convention",
-     "method": "AI"
-    },
-    "abstract_deadline": {
-     "value": "2026-12-11",
-     "snippet": "Submit\nyour abstract by 11 December",
-     "url": "https://www.sigmanursing.org/events/biennial-convention",
-     "method": "AI"
-    }
-   },
-   "history": [],
-   "ai_found": {
-    "start_date": {
-     "value": "2027-10-29",
-     "snippet": "29 October – 1 November 2027",
-     "url": "https://www.sigmanursing.org/events/biennial-convention",
-     "method": "AI"
-    },
-    "end_date": {
-     "value": "2027-11-01",
-     "snippet": "29 October – 1 November 2027",
-     "url": "https://www.sigmanursing.org/events/biennial-convention",
-     "method": "AI"
-    },
-    "abstract_deadline": {
-     "value": "2026-12-11",
-     "snippet": "Submit\nyour abstract by 11 December",
-     "url": "https://www.sigmanursing.org/events/biennial-convention",
-     "method": "AI"
-    }
-   },
-   "ai_hash": "71bcca8637dd5eed",
-   "last_ok": "2026-12-07T02:34:58+00:00"
-  },
-  "eafons": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
-   "pages": [
-    {
-     "url": "https://ns.mahidol.ac.th/eafons2027/abstract.html",
-     "status": 200,
-     "chars": 4117
-    },
-    {
-     "url": "https://ns.mahidol.ac.th/eafons2027/",
-     "status": 200,
-     "chars": 1852
-    }
-   ],
-   "found": {
-    "abstract_deadline": {
-     "value": "2026-11-15",
-     "snippet": "entralWorld, Bangkok, Thailand Register Now Abstract Submission Abstract Submission Guideline Important Dates Abstract Submission Deadline: 15 November, 2026 First Acceptance Notification:",
-     "url": "https://ns.mahidol.ac.th/eafons2027/",
      "method": "규칙"
     }
    },
    "history": [],
    "ai_found": {},
    "ai_hash": null,
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "last_ok": "2026-12-21T00:25:12+00:00"
+  },
+  "sigma-convention": {
+   "checked_at": "2026-12-21T00:25:12+00:00",
+   "pages": [
+    {
+     "url": "https://www.sigmanursing.org/events/biennial-convention",
+     "status": 200,
+     "chars": 3052
+    }
+   ],
+   "found": {
+    "start_date": {
+     "value": "2027-10-29",
+     "snippet": "29 October – 1 November 2027",
+     "url": "https://www.sigmanursing.org/events/biennial-convention",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-11-01",
+     "snippet": "29 October – 1 November 2027",
+     "url": "https://www.sigmanursing.org/events/biennial-convention",
+     "method": "AI"
+    },
+    "abstract_deadline": {
+     "value": "2026-12-23",
+     "snippet": "The deadline has been extended to 23 December!",
+     "url": "https://www.sigmanursing.org/events/biennial-convention",
+     "method": "AI"
+    }
+   },
+   "history": [
+    {
+     "at": "2026-12-21T00:25:12+00:00",
+     "field": "abstract_deadline",
+     "old": "2026-12-11",
+     "new": "2026-12-23"
+    }
+   ],
+   "ai_found": {
+    "start_date": {
+     "value": "2027-10-29",
+     "snippet": "29 October – 1 November 2027",
+     "url": "https://www.sigmanursing.org/events/biennial-convention",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-11-01",
+     "snippet": "29 October – 1 November 2027",
+     "url": "https://www.sigmanursing.org/events/biennial-convention",
+     "method": "AI"
+    },
+    "abstract_deadline": {
+     "value": "2026-12-23",
+     "snippet": "The deadline has been extended to 23 December!",
+     "url": "https://www.sigmanursing.org/events/biennial-convention",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "b9c4bcca696b22bc",
+   "last_ok": "2026-12-21T00:25:12+00:00"
+  },
+  "eafons": {
+   "checked_at": "2026-12-21T00:25:12+00:00",
+   "pages": [
+    {
+     "url": "https://ns.mahidol.ac.th/eafons2027/abstract.html",
+     "status": 200,
+     "chars": 4211
+    },
+    {
+     "url": "https://ns.mahidol.ac.th/eafons2027/",
+     "status": 200,
+     "chars": 1946
+    }
+   ],
+   "found": {},
+   "history": [],
+   "ai_found": {
+    "abstract_deadline": {
+     "value": "2026-11-15",
+     "snippet": "Abstract Submission Deadline:\n15 November, 2026",
+     "url": "https://ns.mahidol.ac.th/eafons2027/abstract.html",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "402e60d79a78dfc4",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "ifnc": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
      "status": 200,
-     "chars": 7072
+     "chars": 7084
     },
     {
      "url": "https://internationalfamilynursing.org/",
      "status": 200,
-     "chars": 3516
+     "chars": 3529
     }
    ],
    "found": {
     "start_date": {
      "value": "2027-07-20",
-     "snippet": "y Liaisons IFN Foundation Overview Donations Legacy Giving Close Register Today 18th International Family Nursing Conference (IFNC18) Dates July 20 – 23, 2027 Location School of Nursing, U. of Porto (located near Sao Joao Univer",
+     "snippet": "July 20 – 23, 2027",
      "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-07-23",
-     "snippet": "y Liaisons IFN Foundation Overview Donations Legacy Giving Close Register Today 18th International Family Nursing Conference (IFNC18) Dates July 20 – 23, 2027 Location School of Nursing, U. of Porto (located near Sao Joao Univer",
+     "snippet": "July 20 – 23, 2027",
      "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-07-20",
+     "snippet": "July 20 – 23, 2027",
+     "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-07-23",
+     "snippet": "July 20 – 23, 2027",
+     "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
+     "method": "AI"
+    },
+    "abstract_deadline": {
+     "value": "2026-09-01",
+     "snippet": "Submissions will be accepted through Tuesday, September 1, 2026",
+     "url": "https://internationalfamilynursing.org/conference/18th-international-family-nursing-conference-ifnc18/",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "2f6a17297fa1bf42",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "rcn-inrc": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://www.rcn.org.uk/news-and-events/events/uk-rcninrc27-070927",
      "status": 200,
-     "chars": 6060
+     "chars": 6091
     },
     {
      "url": "https://www.rcn.org.uk/Get-Involved/Forums/Research-Forum/Events",
      "status": 200,
-     "chars": 5324
+     "chars": 5578
     }
    ],
    "found": {
@@ -218,11 +231,11 @@
      "method": "AI"
     }
    },
-   "ai_hash": "e74b849c220dcbad",
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_hash": "bd0c10079f1f3706",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "pnae-congress": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://pnae.eu/pnae-congresses/",
@@ -278,10 +291,10 @@
     }
    },
    "ai_hash": "5358ff381657b143",
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "pas-meeting": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://www.pas-meeting.org/2027-abstracts/",
@@ -297,16 +310,16 @@
    "found": {},
    "history": [],
    "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_hash": "e71fe3a938ed9154",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "eaps-congress": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://eaps2027.kenes.com/",
      "status": 200,
-     "chars": 3346
+     "chars": 3360
     }
    ],
    "found": {
@@ -338,11 +351,11 @@
      "method": "AI"
     }
    },
-   "ai_hash": "1927b078859c6634",
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_hash": "4dc53aaa1ec66f71",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "espnic-congress": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://www.mcascientificevents.eu/espnic/welcome/",
@@ -386,10 +399,10 @@
     }
    },
    "ai_hash": "a72918785ad954db",
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "ipa-congress": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://ipacongress.org/kigali/index.php",
@@ -440,88 +453,63 @@
     }
    },
    "ai_hash": "3cc8e24ee5519479",
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "aap-nce": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://aapexperience.org/abstracts/",
-     "status": 200,
-     "chars": 14957
+     "error": "ReadTimeout"
     },
     {
      "url": "https://aapexperience.org/",
      "status": 200,
-     "chars": 5985
+     "chars": 5886
     }
    ],
    "found": {
-    "start_date": {
-     "value": "2027-10-15",
-     "snippet": "The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027.",
-     "url": "https://aapexperience.org/abstracts/",
-     "method": "AI"
-    },
-    "end_date": {
-     "value": "2027-10-19",
-     "snippet": "The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027.",
-     "url": "https://aapexperience.org/abstracts/",
-     "method": "AI"
-    },
     "abstract_deadline": {
-     "value": "2027-04-09",
-     "snippet": "Submissions are due April 9, 2027.",
-     "url": "https://aapexperience.org/abstracts/",
-     "method": "AI"
+     "value": "2027-01-31",
+     "snippet": "1200 Abstracts Displaying the Latest in Pediatric Care 6+ Special Events 65+ Section / Council Programs Access to Session recordings Until January 31, 2027 Endless Opportunities to Network with Your Colleagues Explore Educati",
+     "url": "https://aapexperience.org/",
+     "method": "규칙"
     }
    },
-   "history": [],
-   "ai_found": {
-    "start_date": {
-     "value": "2027-10-15",
-     "snippet": "The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027.",
-     "url": "https://aapexperience.org/abstracts/",
-     "method": "AI"
-    },
-    "end_date": {
-     "value": "2027-10-19",
-     "snippet": "The 2027 National Conference & Exhibition will take place in Chicago, IL, October 15-19, 2027.",
-     "url": "https://aapexperience.org/abstracts/",
-     "method": "AI"
-    },
-    "abstract_deadline": {
-     "value": "2027-04-09",
-     "snippet": "Submissions are due April 9, 2027.",
-     "url": "https://aapexperience.org/abstracts/",
-     "method": "AI"
+   "history": [
+    {
+     "at": "2026-12-21T00:25:12+00:00",
+     "field": "abstract_deadline",
+     "old": "2027-04-09",
+     "new": "2027-01-31"
     }
-   },
-   "ai_hash": "7de29a53abf65a1d",
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   ],
+   "ai_found": {},
+   "ai_hash": "cb5d9653e5db7683",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "wfpiccs-congress": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://wfpiccs.org/wfpiccs-congresses/",
      "status": 200,
-     "chars": 10749
+     "chars": 10977
     },
     {
      "url": "https://wfpiccs.org/",
      "status": 200,
-     "chars": 8954
+     "chars": 9182
     }
    ],
    "found": {},
    "history": [],
    "ai_found": {},
-   "ai_hash": "556d015cb99ba87b",
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_hash": "4d693b2cd5242e30",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "eap-congress": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://eap-congress.org/abstracts/",
@@ -564,10 +552,10 @@
     }
    },
    "ai_hash": "f8d696acce08454f",
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "amia-annual": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/annual-symposium",
@@ -582,7 +570,7 @@
    "last_ok": null
   },
   "amia-amplify": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/2027-amplify-informatics-conference/summit-proposals",
@@ -602,7 +590,7 @@
    "last_ok": null
   },
   "medinfo": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://www.medinfo-2027.org/abstracts.php",
@@ -612,33 +600,27 @@
     {
      "url": "https://www.medinfo-2027.org/",
      "status": 200,
-     "chars": 7595
+     "chars": 7623
     }
    ],
    "found": {
     "start_date": {
      "value": "2027-08-29",
-     "snippet": "August 29 – September 2, 2027",
+     "snippet": "Scientific Tracks and Abstracts | MEDINFO 2027 M E D I N F O 2 0 2 7 August 29 – September 2, 2027 · Dubai Home About Call for Submissions Visit us Discover Dubai Visa",
      "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "AI"
+     "method": "규칙"
     },
     "end_date": {
      "value": "2027-09-02",
-     "snippet": "August 29 – September 2, 2027",
+     "snippet": "Scientific Tracks and Abstracts | MEDINFO 2027 M E D I N F O 2 0 2 7 August 29 – September 2, 2027 · Dubai Home About Call for Submissions Visit us Discover Dubai Visa",
      "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "AI"
+     "method": "규칙"
     },
     "abstract_deadline": {
-     "value": "2027-01-31",
-     "snippet": "Submission Deadline for papers and posters, panels and workshop\nSunday\n31 Jan 2027",
+     "value": "2027-04-02",
+     "snippet": "Submission Deadline for papers and posters, panels and workshop Friday 03 02 Apr 2027 Emerging Technologies & AI-generated Tracks Submission Deadline Frida",
      "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "AI"
-    },
-    "abstract_open": {
-     "value": "2026-11-10",
-     "snippet": "Call for Submissions\nNext\nTuesday\n10 Nov 2026",
-     "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "AI"
+     "method": "규칙"
     }
    },
    "history": [
@@ -647,63 +629,44 @@
      "field": "abstract_deadline",
      "old": "2027-01-31",
      "new": "2027-04-30"
+    },
+    {
+     "at": "2026-12-21T00:25:12+00:00",
+     "field": "abstract_deadline",
+     "old": "2027-01-31",
+     "new": "2027-04-02"
     }
    ],
-   "ai_found": {
-    "start_date": {
-     "value": "2027-08-29",
-     "snippet": "August 29 – September 2, 2027",
-     "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "AI"
-    },
-    "end_date": {
-     "value": "2027-09-02",
-     "snippet": "August 29 – September 2, 2027",
-     "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "AI"
-    },
-    "abstract_open": {
-     "value": "2026-11-10",
-     "snippet": "Call for Submissions\nNext\nTuesday\n10 Nov 2026",
-     "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "AI"
-    },
-    "abstract_deadline": {
-     "value": "2027-01-31",
-     "snippet": "Submission Deadline for papers and posters, panels and workshop\nSunday\n31 Jan 2027",
-     "url": "https://www.medinfo-2027.org/abstracts.php",
-     "method": "AI"
-    }
-   },
-   "ai_hash": "c20c63f00917b843",
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_found": {},
+   "ai_hash": null,
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "mie": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://mie2027.efmi.org/call-for-papers",
      "status": 200,
-     "chars": 9279
+     "chars": 9309
     },
     {
      "url": "https://mie2027.efmi.org/",
      "status": 200,
-     "chars": 2218
+     "chars": 2260
     }
    ],
    "found": {
     "start_date": {
      "value": "2027-04-26",
-     "snippet": "ease see the MIE 2027 Key Dates page. We invite submissions for Medical Informatics Europe (MIE) 2027, to be held in Tallinn, Estonia, from 26 to 30 April 2027. The conference theme, e mpowering people with trusted, sustainable,",
+     "snippet": "from 26 to 30 April 2027",
      "url": "https://mie2027.efmi.org/call-for-papers",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-04-30",
-     "snippet": "ease see the MIE 2027 Key Dates page. We invite submissions for Medical Informatics Europe (MIE) 2027, to be held in Tallinn, Estonia, from 26 to 30 April 2027. The conference theme, e mpowering people with trusted, sustainable,",
+     "snippet": "from 26 to 30 April 2027",
      "url": "https://mie2027.efmi.org/call-for-papers",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [
@@ -714,12 +677,25 @@
      "new": "2027-01-26"
     }
    ],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-04-26",
+     "snippet": "from 26 to 30 April 2027",
+     "url": "https://mie2027.efmi.org/call-for-papers",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-04-30",
+     "snippet": "from 26 to 30 April 2027",
+     "url": "https://mie2027.efmi.org/call-for-papers",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "125ec99cfb58ceae",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "ni": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://amia.org/education-events/nursing-informatics-2028",
@@ -734,7 +710,7 @@
    "last_ok": null
   },
   "isrii": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://isrii.org/event/isriis-15th-scientific-meeting/",
@@ -744,21 +720,21 @@
     {
      "url": "https://isrii.org/",
      "status": 200,
-     "chars": 2773
+     "chars": 2877
     }
    ],
    "found": {
     "start_date": {
-     "value": "2027-09-21",
-     "snippet": "rdinators, economists, policy experts, and industry associates. Membership Benefits Save the Date! ISRII15 will be held at Aarhus, Denmark, September 21-23, 2027, with pre-conference workshops on September 20. Learn more A multi-di",
-     "url": "https://isrii.org/",
-     "method": "규칙"
+     "value": "2027-09-20",
+     "snippet": "September 20, 2027",
+     "url": "https://isrii.org/event/isriis-15th-scientific-meeting/",
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-09-23",
-     "snippet": "rdinators, economists, policy experts, and industry associates. Membership Benefits Save the Date! ISRII15 will be held at Aarhus, Denmark, September 21-23, 2027, with pre-conference workshops on September 20. Learn more A multi-di",
-     "url": "https://isrii.org/",
-     "method": "규칙"
+     "snippet": "September 23, 2027",
+     "url": "https://isrii.org/event/isriis-15th-scientific-meeting/",
+     "method": "AI"
     }
    },
    "history": [
@@ -769,42 +745,49 @@
      "new": "2027-09-21"
     }
    ],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-09-20",
+     "snippet": "September 20, 2027",
+     "url": "https://isrii.org/event/isriis-15th-scientific-meeting/",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-09-23",
+     "snippet": "September 23, 2027",
+     "url": "https://isrii.org/event/isriis-15th-scientific-meeting/",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "6dc11c5dda382f76",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "sbm": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
      "status": 200,
-     "chars": 17163
+     "chars": 17190
     },
     {
      "url": "https://www.sbm.org/events/annual-meeting",
      "status": 200,
-     "chars": 7202
+     "chars": 7229
     }
    ],
    "found": {
     "start_date": {
      "value": "2027-04-14",
-     "snippet": "BM) is now accepting Rapid Communication Poster abstract submissions for the 2027 Annual Meeting & Scientific Sessions in Atlanta, GA, from April 14-17, 2027! Abstracts MUST be submitted according to SBM's specific guidelines l",
+     "snippet": "April 14-17, 2027",
      "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
-     "method": "규칙"
+     "method": "AI"
     },
     "end_date": {
      "value": "2027-04-17",
-     "snippet": "BM) is now accepting Rapid Communication Poster abstract submissions for the 2027 Annual Meeting & Scientific Sessions in Atlanta, GA, from April 14-17, 2027! Abstracts MUST be submitted according to SBM's specific guidelines l",
+     "snippet": "April 14-17, 2027",
      "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
-     "method": "규칙"
-    },
-    "abstract_deadline": {
-     "value": "2026-11-20",
-     "snippet": "ours of submitting your abstract, contact the national office at (414) 918-3156 or at info@sbm.org . Submission Deadline EXTENDED : Friday, November 20, 2026, at 11:59 p.m. ET SBM's 2027 Abstract Submission Portal Is Open! The",
-     "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
-     "method": "규칙"
+     "method": "AI"
     }
    },
    "history": [
@@ -815,12 +798,37 @@
      "new": "2026-11-20"
     }
    ],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-04-14",
+     "snippet": "April 14-17, 2027",
+     "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-04-17",
+     "snippet": "April 14-17, 2027",
+     "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
+     "method": "AI"
+    },
+    "abstract_open": {
+     "value": "2026-07-16",
+     "snippet": "Thursday, July 16, 2026",
+     "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
+     "method": "AI"
+    },
+    "abstract_deadline": {
+     "value": "2026-09-04",
+     "snippet": "Deadline extended to Friday, September 4, 2026",
+     "url": "https://www.sbm.org/events/annual-meeting/program/abstracts",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "ca9ade95c320c488",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "ania": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://www.ania.org/events/2027-ania-annual-conference",
@@ -828,27 +836,53 @@
      "chars": 2909
     }
    ],
-   "found": {},
+   "found": {
+    "start_date": {
+     "value": "2027-03-11",
+     "snippet": "Thursday, March 11, 2027",
+     "url": "https://www.ania.org/events/2027-ania-annual-conference",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-03-13",
+     "snippet": "Saturday, March 13, 2027",
+     "url": "https://www.ania.org/events/2027-ania-annual-conference",
+     "method": "AI"
+    }
+   },
    "history": [],
-   "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_found": {
+    "start_date": {
+     "value": "2027-03-11",
+     "snippet": "Thursday, March 11, 2027",
+     "url": "https://www.ania.org/events/2027-ania-annual-conference",
+     "method": "AI"
+    },
+    "end_date": {
+     "value": "2027-03-13",
+     "snippet": "Saturday, March 13, 2027",
+     "url": "https://www.ania.org/events/2027-ania-annual-conference",
+     "method": "AI"
+    }
+   },
+   "ai_hash": "3fa15ed08103cb32",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   },
   "netnep": {
-   "checked_at": "2026-12-07T02:34:58+00:00",
+   "checked_at": "2026-12-21T00:25:12+00:00",
    "pages": [
     {
      "url": "https://www.elsevier.com/events/conferences/all/international-nurse-education-conference",
      "status": 200,
-     "chars": 9193
+     "chars": 9194
     }
    ],
    "found": {},
    "history": [],
    "ai_found": {},
-   "ai_hash": null,
-   "last_ok": "2026-12-07T02:34:58+00:00"
+   "ai_hash": "3a6b916c062de220",
+   "last_ok": "2026-12-21T00:25:12+00:00"
   }
  },
- "updated": "2026-12-07T02:34:58+00:00"
+ "updated": "2026-12-21T00:25:12+00:00"
 }
